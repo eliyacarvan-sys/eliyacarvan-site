@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>אליה נגררים וקראוונים | פודטראקים ועגלות קפה בהתאמה אישית</title>
+<meta name="description" content="פודטראקים, עגלות קפה ונגררים מיוחדים בהתאמה אישית ובייצור כחול לבן. מתכננים, בונים ומלווים אתכם מהרעיון ועד הלקוח הראשון.">
+<meta name="theme-color" content="#16244a">
+<link rel="canonical" href="https://eliyacarvan.co.il/">
+<link rel="icon" type="image/png" href="img/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:site_name" content="אליה נגררים וקראוונים">
+<meta property="og:title" content="אליה נגררים וקראוונים | פודטראקים ועגלות קפה בהתאמה אישית">
+<meta property="og:description" content="פודטראקים, עגלות קפה ונגררים מיוחדים בהתאמה אישית ובייצור כחול לבן. מתכננים, בונים ומלווים אתכם מהרעיון ועד הלקוח הראשון.">
+<meta property="og:url" content="https://eliyacarvan.co.il/">
+<meta property="og:image" content="https://eliyacarvan.co.il/img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+ --navy:#16244a;--navy2:#0e1833;--ink:#0b1a3c;--muted:#5a6478;
+ --orange:#e2770f;--orange2:#c9630a;--gold:#c9b37a;--gold2:#e9dcb8;
+ --bg:#f4f4f2;--card:#fff;--line:#e3e3df;
+ --r:18px;--sh:0 10px 30px rgba(14,24,51,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;font-family:Heebo,system-ui,sans-serif;color:var(--ink);background:#fff;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+h1,h2,h3{margin:0;line-height:1.15;font-weight:900;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.6vw,46px)}
+h2+.lead{text-wrap:pretty}
+h3{font-size:22px;font-weight:800}
+p{margin:0}
+.sec{padding:clamp(56px,9vw,110px) 0}
+.kick{display:inline-flex;align-items:center;gap:10px;color:var(--orange);font-weight:800;font-size:15px;letter-spacing:.04em;margin-bottom:12px}
+.kick::before{content:"";width:28px;height:3px;border-radius:3px;background:currentColor}
+.lead{font-size:clamp(17px,2vw,19px);color:var(--muted);max-width:640px;margin-top:14px}
+.navy{background:var(--navy);color:#fff}
+.navy .lead{color:#c8d0e4}
+.navy .kick{color:var(--gold)}
+.center{text-align:center}.center .lead{margin-inline:auto}.center .kick::after{content:"";width:28px;height:3px;border-radius:3px;background:currentColor}
+svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+svg.f{fill:currentColor;stroke:none}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;font:800 17px Heebo,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,background .15s,box-shadow .15s}
+.btn:active{transform:scale(.98)}
+.btn-o{background:var(--orange);color:#fff;box-shadow:0 8px 22px rgba(226,119,15,.35)}
+.btn-o:hover{background:var(--orange2)}
+.btn-g{background:rgba(255,255,255,.12);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}
+.btn-g:hover{background:rgba(255,255,255,.22)}
+.btn-n{background:var(--navy);color:#fff}
+.btn-n:hover{background:var(--navy2)}
+.btn svg.i{font-size:21px}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(244,244,242,.94);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:18px;height:72px}
+.logo img{height:52px;width:auto}
+nav{display:flex;gap:26px;margin-inline-start:auto}
+nav a{text-decoration:none;font-weight:600;font-size:16px;color:var(--ink);position:relative;padding:6px 0}
+nav a::after{content:"";position:absolute;inset-inline:0;bottom:0;height:2px;background:var(--orange);transform:scaleX(0);transition:transform .2s}
+nav a:hover::after{transform:scaleX(1)}
+.hd-act{display:flex;gap:10px;align-items:center}
+.tel{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:800;font-size:16px;direction:ltr}
+.tel svg{font-size:19px;color:var(--orange)}
+.tel2{display:none}@media (min-width:1180px){.tel2{display:inline-flex}}
+.sq{width:46px;height:46px;border-radius:12px;background:var(--navy);color:#fff;display:grid;place-items:center;text-decoration:none}
+.sq svg{font-size:24px}
+.sq:hover{background:var(--orange)}
+@media (max-width:900px){nav{display:none}.hd-act{margin-inline-start:auto}.tel span{display:none}.tel{width:46px;height:46px;justify-content:center;border-radius:12px;background:#fff;box-shadow:inset 0 0 0 1.5px var(--line)}.logo img{height:44px}}
+
+/* hero */
+.hero{position:relative;color:#fff;background:radial-gradient(1100px 600px at 85% 10%,#22356a 0,transparent 60%),linear-gradient(160deg,#16244a 0%,#0e1833 70%);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:auto 0 0 0;height:6px;background:linear-gradient(90deg,var(--gold),var(--orange))}
+.hero-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);align-items:center;gap:clamp(32px,5vw,64px);padding:clamp(40px,6vw,80px) 0 clamp(54px,7vw,90px)}
+.hero-ph{position:relative;margin:0;min-width:0}
+.hero-tx{min-width:0}
+.hero-ph picture{display:block;width:100%;border-radius:26px;overflow:hidden}
+.hero-ph img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:26px}
+.hero-ph picture{box-shadow:0 30px 70px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.08)}
+.hero-ph figcaption{position:absolute;bottom:-18px;right:24px;display:flex;align-items:center;gap:10px;background:#fff;color:var(--ink);font-weight:800;font-size:15px;padding:10px 16px;border-radius:14px;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.hero-ph figcaption b{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--orange);color:#fff;font-size:18px}
+.hero .tag3{display:inline-flex;align-items:center;gap:8px;background:rgba(201,179,122,.14);color:var(--gold2);font-weight:700;font-size:14px;padding:7px 14px;border-radius:999px;box-shadow:inset 0 0 0 1px rgba(201,179,122,.35);margin-bottom:18px}
+.hero h1{font-size:clamp(36px,5.4vw,64px);line-height:1.08}
+.hero h1 em{font-style:normal;color:var(--gold);display:block}
+.hero p.sub{font-size:clamp(17px,2vw,21px);color:#d5dcee;max-width:560px;margin-top:18px;font-weight:500}
+.hero .cta{display:grid;grid-template-columns:auto auto;justify-content:start;gap:12px;margin-top:30px}
+.hero .cta .btn-gal{grid-column:1/-1}
+.hero .cta .btn{white-space:nowrap}
+.btn-gal{background:transparent;color:var(--gold2);box-shadow:inset 0 0 0 1.5px rgba(201,179,122,.6)}
+.btn-gal:hover{background:rgba(201,179,122,.14)}
+.btn-gal .ct{background:var(--gold);color:var(--navy2);font-size:13px;font-weight:900;padding:2px 9px;border-radius:999px}
+.badges{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;padding:0;list-style:none;font-weight:600;font-size:15px;color:#e9edf7}
+.badges li{display:flex;align-items:center;gap:8px}
+.badges svg{color:var(--gold);font-size:19px}
+@media (max-width:900px){
+ .hero-in{grid-template-columns:1fr;padding:0 0 46px;gap:34px}
+ .hero-ph{order:-1;margin-inline:-20px;width:auto}
+ .hero-ph picture,.hero-ph img{border-radius:0 0 26px 26px}
+ .hero-ph figcaption{right:20px;font-size:14px;bottom:-16px}
+ .hero .cta{grid-template-columns:1fr}
+ .hero .cta .btn{width:100%}
+ .hero h1 em{display:inline}
+}
+
+
+/* categories with carousels */
+.cats{display:grid;gap:clamp(28px,4vw,44px);margin-top:44px}
+.cat{display:grid;grid-template-columns:1.35fr 1fr;gap:0;background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);align-items:stretch;border:1px solid rgba(14,24,51,.06)}
+.cat.rev .car{order:2}
+.ctx{padding:clamp(22px,3.4vw,40px);display:flex;flex-direction:column;gap:12px;justify-content:center}
+.ctx p{color:var(--muted);font-size:16.5px}
+.ctx .sz{color:var(--orange);font-weight:800;font-size:15px;margin-top:-6px;direction:rtl}
+.ctx h3{font-size:clamp(24px,2.8vw,30px)}
+.ctx .btn{align-self:flex-start;min-height:50px;font-size:16px;margin-top:6px}
+.tag2{align-self:flex-start;background:var(--navy);color:#fff;font-weight:800;font-size:12.5px;letter-spacing:.12em;padding:6px 12px;border-radius:999px;direction:ltr}
+.car{position:relative;background:#dfe2ea;min-width:0;overflow:hidden}
+.track{display:flex;height:100%;transition:transform .3s cubic-bezier(.2,.8,.2,1);touch-action:pan-y;will-change:transform;outline-offset:-3px}
+.track.drag{transition:none}
+.track::-webkit-scrollbar{display:none}
+.track figure{margin:0;flex:0 0 100%;aspect-ratio:4/3}
+.track img{width:100%;height:100%;object-fit:cover;-webkit-user-drag:none;user-select:none;pointer-events:none}
+.cb{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--ink);display:grid;place-items:center;cursor:pointer;font-size:21px;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.cb:hover{background:var(--orange);color:#fff}
+.cp{right:12px}.cn{left:12px}
+.cnt{position:absolute;top:12px;left:12px;background:rgba(14,24,51,.75);color:#fff;font-size:13px;font-weight:700;padding:4px 11px;border-radius:999px;direction:ltr}
+.dots{position:absolute;bottom:12px;left:0;right:0;display:flex;justify-content:center;gap:6px}
+.dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.55);transition:all .2s}
+.dots i.on{background:#fff;width:20px;border-radius:4px}
+#inside .car{border-radius:var(--r);overflow:hidden;box-shadow:var(--sh)}
+@media (max-width:900px){.cat{grid-template-columns:1fr}.cat.rev .car{order:0}.cb{width:40px;height:40px;font-size:19px}}
+/* gallery grid */
+.gsec{background:#fff}
+.gal-hd2{display:flex;align-items:flex-end;justify-content:space-between;gap:20px 40px;flex-wrap:wrap}
+.gal-hd2 .btn{flex:none}
+.gal{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:36px}
+.gi{position:relative;display:block;width:100%;aspect-ratio:1;margin:0;padding:0;border:0;border-radius:14px;overflow:hidden;cursor:zoom-in;background:#dfe2ea}
+.gi img{width:100%;height:100%;object-fit:cover;transition:transform .5s,filter .3s}
+.gi::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(14,24,51,.06);pointer-events:none}
+.gi:hover img{transform:scale(1.06);filter:brightness(1.05)}
+.gal-note.center{margin-top:24px}
+@media (max-width:1000px){.gal{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:640px){.gal{grid-template-columns:repeat(3,1fr);gap:6px;margin-top:26px}.gi{border-radius:10px}.gal-hd2 .btn{display:none}}
+
+/* models */
+.ticks{list-style:none;padding:0;margin:2px 0 6px;display:grid;gap:7px;font-size:15.5px}
+.ticks li{display:flex;gap:9px;align-items:flex-start}
+.ticks svg{color:var(--orange);font-size:19px;margin-top:3px}
+.other{margin-top:22px;display:grid;grid-template-columns:1.1fr 1fr;align-items:stretch;background:var(--navy);color:#fff;border-radius:var(--r);overflow:hidden;box-shadow:var(--sh)}
+.other img{width:100%;height:100%;object-fit:cover;min-height:240px}
+.other .tx{padding:clamp(24px,4vw,44px);display:flex;flex-direction:column;justify-content:center;gap:14px}
+.other h3{font-size:clamp(24px,3vw,32px)}
+.other p{color:#c8d0e4}
+.other .btn{align-self:flex-start}
+@media (max-width:900px){.other{grid-template-columns:1fr;max-width:520px;margin-inline:auto}.other img{min-height:0;aspect-ratio:16/10}}
+
+/* gallery note */
+.gal-note{margin-top:18px;color:var(--muted);font-size:16px}
+.gal-note b{color:var(--ink)}
+
+/* process */
+.steps{list-style:none;padding:0;margin:48px 0 0;display:grid;grid-template-columns:repeat(5,1fr);gap:16px;counter-reset:s}
+.steps li{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:24px 20px;position:relative}
+.steps .n{width:46px;height:46px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-weight:900;font-size:20px;margin-bottom:16px}
+.steps h3{font-size:19px;margin-bottom:8px}
+.steps p{color:#c8d0e4;font-size:15.5px}
+.proc-cta{margin-top:40px}
+@media (max-width:1000px){.steps{grid-template-columns:1fr;gap:0}
+ .steps li{background:none;border:0;border-radius:0;padding:0 64px 28px 0}
+ .steps .n{position:absolute;right:0;top:-4px;margin:0}
+ .steps li:not(:last-child)::before{content:"";position:absolute;right:22px;top:46px;bottom:4px;width:2px;background:rgba(201,179,122,.45)}}
+
+/* inside */
+.inside{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px);align-items:center}
+.pics{position:relative;padding-bottom:60px}
+.pics img{border-radius:var(--r);box-shadow:var(--sh)}
+.pics .a{width:78%;aspect-ratio:4/5;object-fit:cover}
+.pics .b{position:absolute;left:0;bottom:0;width:52%;aspect-ratio:4/3;object-fit:cover;border:6px solid #fff}
+.feat{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.feat li{display:flex;align-items:center;gap:12px;background:var(--bg);border-radius:14px;padding:14px 16px;font-weight:600;font-size:16px}
+.feat svg{width:40px;height:40px;padding:9px;border-radius:11px;background:var(--navy);color:var(--gold);flex:none}
+@media (max-width:860px){.inside{grid-template-columns:1fr}.pics{max-width:520px}}
+@media (max-width:420px){.feat{grid-template-columns:1fr}}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
+.why div{background:#fff;border-radius:var(--r);padding:26px 20px;box-shadow:var(--sh);text-align:center}
+.why svg{width:62px;height:62px;padding:15px;border-radius:50%;background:var(--gold2);color:var(--navy);margin:0 auto 14px;stroke-width:1.6}
+.why h3{font-size:19px;margin-bottom:8px}
+.why p{color:var(--muted);font-size:15.5px}
+@media (max-width:1000px){.why{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.why{grid-template-columns:1fr}.why div{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;text-align:start;align-items:start;padding:20px}.why svg{grid-row:span 2;margin:0}}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(28px,5vw,64px);align-items:center}
+.about .ph{position:relative}
+.about .ph img{border-radius:var(--r);width:100%;aspect-ratio:4/4.2;object-fit:cover}
+.about .ph::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:2px solid var(--gold);border-radius:var(--r);z-index:0}
+.about .ph img{position:relative;z-index:1}
+.about .tx p{color:#d6dcec;margin-top:16px;font-size:17.5px}
+.about .sig{margin-top:24px;display:flex;align-items:center;gap:14px;font-weight:800;color:var(--gold)}
+.about .sig::before{content:"";width:40px;height:2px;background:var(--gold)}
+@media (max-width:860px){.about{grid-template-columns:1fr}.about .ph{max-width:480px;margin-inline:18px 0}}
+
+/* testimonials */
+.quotes{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:46px}
+.q{background:#fff;border-radius:var(--r);padding:28px 22px 22px;box-shadow:var(--sh);display:flex;flex-direction:column;position:relative}
+.q .mk{font:900 64px/0.6 Georgia,serif;color:var(--gold);height:30px}
+.q p{font-size:16px;color:#2c3650;flex:1}
+.q .who{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-weight:800}
+.q .who small{display:block;font-weight:500;color:var(--muted);font-size:14px}
+.stars{color:var(--orange);letter-spacing:2px;font-size:15px;margin-bottom:8px}
+@media (max-width:1000px){.quotes{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:min(82%,340px);overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 20px 16px;margin-inline:-20px;scrollbar-width:none}.quotes::-webkit-scrollbar{display:none}.q{scroll-snap-align:center}}
+
+/* faq */
+.faq{max-width:820px;margin:40px auto 0;display:grid;gap:12px}
+details{background:#fff;border-radius:14px;box-shadow:0 4px 14px rgba(14,24,51,.07);border:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:20px 22px;font-weight:800;font-size:17.5px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary .pm{width:30px;height:30px;border-radius:50%;background:var(--bg);display:grid;place-items:center;flex:none;transition:transform .2s;color:var(--orange);font-size:18px}
+details[open] summary .pm{transform:rotate(45deg);background:var(--orange);color:#fff}
+details p{padding:0 22px 20px;color:var(--muted)}
+
+/* quote form */
+.qwrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,60px);align-items:start}
+.qside p{color:#c8d0e4;margin-top:14px}
+.qside .contact{margin-top:28px;display:grid;gap:12px}
+.qside .contact a{display:flex;align-items:center;gap:14px;text-decoration:none;font-weight:700;font-size:18px}
+.qside .contact svg{width:48px;height:48px;padding:12px;border-radius:14px;background:rgba(255,255,255,.1);color:var(--gold)}
+.qside .contact .ltr{direction:ltr}
+form{background:#fff;color:var(--ink);border-radius:22px;padding:clamp(22px,4vw,36px);box-shadow:0 24px 60px rgba(0,0,0,.25)}
+fieldset{border:0;padding:0;margin:0 0 22px}
+legend{font-weight:800;font-size:16px;margin-bottom:10px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips label{cursor:pointer;padding:10px 16px;border-radius:999px;border:1.5px solid var(--line);font-weight:600;font-size:15.5px;background:#fff;transition:.15s;user-select:none}
+.chips input:checked+label{background:var(--navy);border-color:var(--navy);color:#fff}
+.chips input:focus-visible+label{outline:3px solid var(--orange);outline-offset:2px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fld{display:grid;gap:6px;margin-bottom:14px}
+.fld label{font-weight:700;font-size:15px}
+.fld input,.fld textarea{font:500 17px Heebo,sans-serif;padding:14px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.fld input:focus,.fld textarea:focus{outline:none;border-color:var(--navy);background:#fff}
+.fld textarea{min-height:92px;resize:vertical}
+#send{width:100%;margin-top:6px;background:#1fa855;box-shadow:0 8px 22px rgba(31,168,85,.3);color:#fff}
+#send:hover{background:#17914a}
+.err{color:#c0392b;font-weight:700;min-height:24px;margin-top:10px;font-size:15px}
+.fine{color:var(--muted);font-size:14px;margin-top:4px;text-align:center}
+@media (max-width:860px){.qwrap{grid-template-columns:1fr}}
+@media (max-width:440px){.row{grid-template-columns:1fr}}
+
+/* footer */
+footer{background:var(--navy2);color:#b9c2d8;padding:46px 0 110px;font-size:15.5px}
+.ft{display:flex;flex-wrap:wrap;gap:26px 40px;align-items:center;justify-content:space-between}
+.ft .lg{background:var(--bg);border-radius:14px;padding:10px 16px;display:inline-block}
+.ft .lg img{height:48px;width:auto}
+.ft ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px 26px}
+.ft a{text-decoration:none;color:#fff;font-weight:600}
+.ft .ltr{direction:ltr;display:inline-block}
+.copy{margin-top:26px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);font-size:14px}
+@media (min-width:901px){footer{padding-bottom:46px}}
+
+/* mobile bar */
+.bar{position:fixed;inset-inline:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1.4fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 -6px 24px rgba(14,24,51,.12);transform:translateY(110%);transition:transform .25s}
+.bar.on{transform:none}
+.bar a{min-height:50px;font-size:16px;padding:0 12px}
+.bar .call{background:var(--navy);color:#fff}
+.bar .wa{background:#1fa855;color:#fff}
+@media (min-width:901px){.bar{display:none}}
+
+.bg{background:var(--bg)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+
+/* quick visualization */
+.vz-fab{position:fixed;left:16px;bottom:24px;z-index:55;display:flex;align-items:center;gap:10px;border:0;cursor:pointer;font:inherit;font-weight:800;font-size:15.5px;color:#fff;background:linear-gradient(135deg,var(--orange),#f0952e);padding:10px 18px 10px 12px;border-radius:999px;box-shadow:0 10px 28px rgba(226,119,15,.45),0 0 0 4px rgba(255,255,255,.9);transition:transform .2s,bottom .25s}
+.vz-fab:hover{transform:translateY(-2px)}
+.vz-fab .vz-ic{width:34px;height:34px;border-radius:50%;background:#fff;color:var(--orange);display:grid;place-items:center;flex:none}
+.vz-fab .vz-ic svg{width:20px;height:20px}
+.vz-fab::after{content:"";position:absolute;inset:-4px;border-radius:999px;box-shadow:0 0 0 0 rgba(226,119,15,.55);animation:vzp 2.4s infinite}
+@keyframes vzp{0%{box-shadow:0 0 0 0 rgba(226,119,15,.5)}70%{box-shadow:0 0 0 14px rgba(226,119,15,0)}100%{box-shadow:0 0 0 0 rgba(226,119,15,0)}}
+@media (prefers-reduced-motion:reduce){.vz-fab::after{animation:none}}
+.vz-peek{position:fixed;left:16px;bottom:88px;z-index:56;width:min(300px,calc(100vw - 32px));background:#fff;color:var(--ink);border-radius:18px;padding:18px 18px 16px;box-shadow:0 18px 50px rgba(14,24,51,.28);animation:vzin .35s cubic-bezier(.2,.8,.2,1)}
+.vz-peek::after{content:"";position:absolute;left:34px;bottom:-8px;width:16px;height:16px;background:#fff;transform:rotate(45deg);border-radius:3px}
+.vz-peek b{display:block;font-size:18px;font-weight:900;margin-bottom:4px;padding-left:22px}
+.vz-peek p{color:var(--muted);font-size:15px;margin-bottom:12px}
+.vz-peek .btn{width:100%;min-height:46px;font-size:15.5px}
+.vz-px{position:absolute;top:8px;left:8px;width:30px;height:30px;border:0;border-radius:50%;background:var(--bg);color:var(--muted);cursor:pointer;font-size:14px}
+@keyframes vzin{from{opacity:0;transform:translateY(12px) scale(.96)}to{opacity:1;transform:none}}
+@media (max-width:900px){body.bar-on .vz-fab{bottom:calc(84px + env(safe-area-inset-bottom))}body.bar-on .vz-peek{bottom:calc(148px + env(safe-area-inset-bottom))}}
+@media (max-width:900px){.vz-fab{font-size:15px;padding:8px 15px 8px 9px}.vz-fab .vz-ic{width:30px;height:30px}}
+
+.vz{border:0;padding:0;width:min(1120px,96vw);max-width:100vw;height:min(780px,94dvh);max-height:100dvh;border-radius:22px;background:#f4f5f7;color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.4);overflow:hidden}
+.vz[open]{display:flex;flex-direction:column}
+.vz::backdrop{background:rgba(8,14,32,.72)}
+.vz-main{flex:1;min-height:0;display:flex}
+.vz-chat{order:0;width:400px;flex:none;display:flex;flex-direction:column;min-height:0;border-left:1px solid var(--line)}
+.vz-stage{order:1;flex:1;position:relative;min-width:0;min-height:0;background:#eef1f5;overflow:hidden}
+.vz-cv{position:absolute;inset:0}
+.vz-cv canvas{outline:none}
+.vz-load{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:var(--muted);font-weight:700;font-size:15px;background:#eef1f5;transition:opacity .4s}
+.vz-load.off{opacity:0;pointer-events:none}
+.vz-spin{width:34px;height:34px;border-radius:50%;border:3px solid #d5dae2;border-top-color:var(--orange);animation:vzs 1s linear infinite}
+@keyframes vzs{to{transform:rotate(360deg)}}
+.vz-views{position:absolute;top:12px;right:12px;display:flex;gap:4px;background:rgba(255,255,255,.92);padding:4px;border-radius:999px;box-shadow:0 4px 14px rgba(14,24,51,.12)}
+.vz-views button{font:inherit;font-size:14px;font-weight:800;border:0;background:transparent;color:var(--ink);padding:7px 13px;border-radius:999px;cursor:pointer;min-height:36px}
+.vz-views button[aria-pressed=true]{background:var(--navy);color:#fff}
+.vz-full{position:absolute;top:12px;left:12px;display:flex;align-items:center;gap:6px;font:inherit;font-size:13.5px;font-weight:800;border:0;background:rgba(255,255,255,.92);color:var(--ink);padding:8px 12px;border-radius:999px;cursor:pointer;box-shadow:0 4px 14px rgba(14,24,51,.12);min-height:44px}
+.vz-full svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.vz-hint{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);background:rgba(22,33,63,.78);color:#fff;font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;pointer-events:none;transition:opacity .6s;white-space:nowrap}
+.vz-hint.off{opacity:0}
+.vz-tag{position:absolute;bottom:12px;right:12px;background:#fff;color:var(--navy);font-size:13px;font-weight:800;padding:5px 11px;border-radius:999px;box-shadow:0 3px 10px rgba(14,24,51,.1);pointer-events:none}
+.vz.full .vz-chat{display:none}
+.vz.no3d .vz-stage{display:none}
+.vz.no3d .vz-chat{width:100%;border:0}
+@media (min-width:901px){.vz.no3d{width:min(460px,100vw)}}
+@media (max-width:900px){
+ .vz{width:100vw;height:100dvh;border-radius:0;margin:0}
+ .vz-main{flex-direction:column}
+ .vz-stage{order:0;flex:none;height:clamp(230px,41dvh,420px)}
+ .vz.full .vz-stage{flex:1;height:auto}
+ .vz-chat{order:1;width:auto;flex:1;border-left:0;border-top:1px solid var(--line)}
+ .vz-hint{bottom:10px;left:auto;right:auto;transform:none;inset-inline-start:12px}
+ .vz-tag{display:none}
+ .vz-views button{padding:6px 11px;font-size:13.5px}
+ .vz-full span{display:none}
+ .vz-full{padding:8px 10px}
+}
+.vz-hd{display:flex;align-items:center;gap:12px;padding:12px 14px;background:var(--navy);color:#fff;flex:none}
+.vz-av{width:42px;height:42px;border-radius:50%;background:var(--gold2);display:grid;place-items:center;flex:none;overflow:hidden}
+.vz-av img{width:36px;height:auto}
+.vz-hd b{display:block;font-size:17px}
+.vz-hd small{color:#b9c3dc;font-size:13px;display:flex;align-items:center;gap:6px}
+.vz-hd small::before{content:"";width:8px;height:8px;border-radius:50%;background:#3ad26f}
+.vz-x{margin-right:auto;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:16px;cursor:pointer}
+.vz-log{flex:1;min-height:70px;overflow-y:auto;padding:14px 14px 8px;display:flex;flex-direction:column;gap:8px;scroll-behavior:smooth}
+.vz-b{max-width:85%;padding:10px 14px;border-radius:18px;font-size:15.5px;line-height:1.45;animation:vzin .25s ease-out;white-space:pre-line}
+.vz-b.bot{align-self:flex-start;background:#fff;border-bottom-right-radius:6px;box-shadow:0 2px 6px rgba(14,24,51,.06)}
+.vz-b.me{align-self:flex-end;background:var(--orange);color:#fff;border-bottom-left-radius:6px;font-weight:600}
+.vz-b.wide{max-width:100%;width:100%;padding:10px}
+.vz-dots{display:inline-flex;gap:4px;padding:4px 2px}
+.vz-dots i{width:7px;height:7px;border-radius:50%;background:#b8bfcc;animation:vzd 1s infinite}
+.vz-dots i:nth-child(2){animation-delay:.15s}.vz-dots i:nth-child(3){animation-delay:.3s}
+@keyframes vzd{0%,60%,100%{transform:none;opacity:.5}30%{transform:translateY(-4px);opacity:1}}
+.vz-ans{flex:none;padding:10px 14px calc(12px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);max-height:60%;overflow-y:auto}
+.vz-ch{display:flex;flex-wrap:wrap;gap:8px}
+.vz-ch button{font:inherit;font-size:15px;font-weight:700;border:1.5px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:9px 14px;cursor:pointer;min-height:44px;display:inline-flex;align-items:center;gap:8px}
+.vz-ch button:hover{border-color:var(--orange)}
+.vz-ch button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.vz-ch .sw{width:20px;height:20px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.18);flex:none}
+.vz-row{display:flex;gap:8px;margin-top:10px}
+.vz-row .btn{flex:1;min-height:48px;font-size:16px}
+.vz-in{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);border-radius:14px;background:#fff;color:var(--ink)}
+.vz-in:focus{outline:none;border-color:var(--orange)}
+.vz-f{display:grid;gap:8px}
+.vz-f label{font-size:13.5px;font-weight:700;color:var(--muted)}
+.vz-two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.vz-err{color:#c0392b;font-size:14px;font-weight:700;min-height:1em}
+.vz-wa{background:#1fa855;color:#fff}
+.vz-ghost{background:transparent;color:var(--muted);box-shadow:inset 0 0 0 1.5px var(--line)}
+.vz-card svg{display:block;width:100%;height:auto;border-radius:14px}
+.vz-card b.h{display:block;font-size:15.5px;padding:2px 6px 0}
+.vz-card ul{list-style:none;padding:10px 6px 2px;margin:0;display:grid;gap:4px;font-size:14.5px}
+.vz-card li b{color:var(--navy)}
+.vz-card small{display:block;color:var(--muted);font-size:12.5px;padding:6px 6px 0}
+.vz-fab .vz-l2{white-space:pre}
+@media (max-width:560px){.vz-fab .vz-l2{display:none}}
+@media (max-width:900px){.vz-ch{gap:6px}.vz-ch button{font-size:14px;padding:7px 12px;min-height:40px}.vz-hd{padding:9px 12px}.vz-av{width:38px;height:38px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></symbol>
+ <symbol id="ph" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+ <symbol id="ok" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 2.6 2.6L16 9.6"/></symbol>
+ <symbol id="pic" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></symbol>
+ <symbol id="ar" viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6"/></symbol>
+ <symbol id="next" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+ <symbol id="prev" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+ <symbol id="i-water" viewBox="0 0 24 24"><path d="M12 2.7s6 6.6 6 11a6 6 0 0 1-12 0c0-4.4 6-11 6-11z"/></symbol>
+ <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+ <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2v20M4.9 6l14.2 12M19.1 6 4.9 18M9 3.5l3 2.5 3-2.5M9 20.5l3-2.5 3 2.5"/></symbol>
+ <symbol id="i-fan" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="9" rx="2"/><path d="M7 10h10M8 17.5c0 1.4-1 2.5-1 2.5M12 17.5V20M16 17.5c0 1.4 1 2.5 1 2.5"/></symbol>
+ <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 10v10"/></symbol>
+ <symbol id="i-box" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 11h16M8 7h2M8 15h2"/></symbol>
+ <symbol id="w-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></symbol>
+ <symbol id="w-help" viewBox="0 0 24 24"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></symbol>
+ <symbol id="w-gov" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="m8.5 14.5 2.5 2.5 4.5-4.5"/></symbol>
+ <symbol id="w-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+ <symbol id="w-ruler" viewBox="0 0 24 24"><path d="M21.3 15.3 8.7 2.7a1 1 0 0 0-1.4 0L2.7 7.3a1 1 0 0 0 0 1.4l12.6 12.6a1 1 0 0 0 1.4 0l4.6-4.6a1 1 0 0 0 0-1.4z"/><path d="m7.5 10.5 2-2M10.5 13.5l2-2M13.5 16.5l2-2"/></symbol>
+ <symbol id="w-star" viewBox="0 0 24 24"><path d="M12 3 4 6.5v5c0 4.7 3.4 8.6 8 9.5 4.6-.9 8-4.8 8-9.5v-5z"/><path d="m12 7.6 1.3 2.7 3 .4-2.2 2.1.5 3L12 14.4l-2.6 1.4.5-3-2.2-2.1 3-.4z"/></symbol>
+</svg>
+
+<header>
+ <div class="wrap hd">
+  <a class="logo" href="#top" aria-label="אליה נגררים, לראש העמוד"><img src="img/logo.png" alt="אליה נגררים וקראוונים" width="480" height="164"></a>
+  <nav aria-label="ניווט ראשי">
+   <a href="#models">הפודטראקים</a>
+   <a href="#process">תהליך העבודה</a>
+   <a href="#about">קצת עלינו</a>
+   <a href="#gallery">גלריה</a>
+   <a href="#quote">צור קשר</a>
+  </nav>
+  <div class="hd-act">
+   <a class="tel" href="tel:+972526515770" aria-label="התקשרו 052-6515770"><svg class="i f"><use href="#ph"/></svg><span>052-6515770</span></a>
+   <a class="tel tel2" href="tel:+972548758577" aria-label="התקשרו 054-8758577"><svg class="i f"><use href="#ph"/></svg><span>054-8758577</span></a>
+   <a class="sq" href="https://wa.me/972526515770" target="_blank" rel="noopener" aria-label="שלחו לנו הודעה בוואטסאפ"><svg class="i f"><use href="#wa"/></svg></a>
+  </div>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap hero-in">
+  <div class="hero-tx">
+   <span class="tag3"><svg class="i"><use href="#ok"/></svg>יצרן מורשה משרד התחבורה</span>
+   <h1>החלטתם להגשים חלום <em>ולפתוח פודטראק?</em></h1>
+   <p class="sub">את הפודטראקים שלנו אנחנו בונים באהבה, במקצוענות, בהתאמה אישית ובייצור כחול לבן.</p>
+   <div class="cta">
+    <a class="btn btn-o" href="#quote">לתכנון הפודטראק שלכם<svg class="i"><use href="#ar"/></svg></a>
+    <a class="btn btn-g" href="https://wa.me/972526515770?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%A4%D7%95%D7%93%D7%98%D7%A8%D7%90%D7%A7" target="_blank" rel="noopener"><svg class="i f"><use href="#wa"/></svg>דברו איתנו בוואטסאפ</a>
+    <a class="btn btn-gal" href="#gallery"><svg class="i"><use href="#pic"/></svg>לגלריית העבודות שלנו</a>
+   </div>
+   <ul class="badges">
+    <li><svg class="i"><use href="#ok"/></svg>בהתאמה אישית לעסק שלכם</li>
+    <li><svg class="i"><use href="#ok"/></svg>ייצור כחול לבן</li>
+    <li><svg class="i"><use href="#ok"/></svg>ליווי גם אחרי המסירה</li>
+   </ul>
+  </div>
+  <figure class="hero-ph">
+   <picture>
+    <source media="(max-width:900px)" srcset="img/hero-m.jpg">
+    <img src="img/hero.jpg" alt="פודטראק שבנינו, פתוח ומואר, עם הדגל של אליה נגררים" width="1600" height="1200" fetchpriority="high">
+   </picture>
+   <figcaption><b><svg class="i"><use href="#ok"/></svg></b>נבנה אצלנו בסדנה</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="sec bg" id="models">
+ <div class="wrap">
+  <div class="center reveal">
+   <span class="kick">הפודטראקים שלנו</span>
+   <h2>איזה פודטראק מתאים לעסק שלך?</h2>
+   <p class="lead">לכל עסק יש פודטראק בהתאמה אישית, שתפור בדיוק לצרכים שלו. אנחנו כאן כדי לבנות אותו איתך, מהרעיון ועד הלקוח הראשון שיטעם. גללו הצידה כדי לראות עוד תמונות מכל דגם.</p>
+  </div>
+  <div class="cats">
+  <article class="cat reveal">
+   <div class="car" aria-roledescription="קרוסלה" aria-label="תמונות של עגלת קפה וקיוסק נייד">
+     <div class="track" tabindex="0"><figure><img src="img/c28-1.jpg" alt="עגלת קפה לבנה עם שלושה חלונות פתוחים" loading="lazy" width="1200" height="900"></figure><figure><img src="img/c28-2.jpg" alt="עגלה בטורקיז עם תאורת שרשרת בתערוכה" loading="lazy" width="1200" height="900"></figure><figure><img src="img/c28-3.jpg" alt="עגלה לבנה עם חלון ודלת פתוחים" loading="lazy" width="1200" height="900"></figure><figure><img src="img/c28-4.jpg" alt="עגלה לבנה קטנה עם חלון הגשה פתוח" loading="lazy" width="1200" height="900"></figure><figure><img src="img/c28-5.jpg" alt="עגלה בצבע מנטה עם חלונות פתוחים" loading="lazy" width="1200" height="900"></figure><figure><img src="img/c28-6.jpg" alt="עגלה לבנה מבפנים, עם דלתות אחוריות פתוחות" loading="lazy" width="1200" height="900"></figure></div>
+     <button class="cb cp" type="button" aria-label="התמונה הקודמת"><svg class="i"><use href="#prev"/></svg></button>
+     <button class="cb cn" type="button" aria-label="התמונה הבאה"><svg class="i"><use href="#next"/></svg></button>
+     <div class="cnt"><span class="cur">1</span> / 6</div>
+     <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+   <div class="ctx">
+    <span class="tag2">COFFEE CART</span>
+    <h3>עגלת קפה וקיוסק נייד</h3>
+    <p class="sz">3 × 1.8 מטר</p>
+    <p>עגלה קומפקטית לקפה, מיצים, גלידה או כל קונספט קטן. קלה לגרירה ולהצבה, באירועים ובמקום קבוע.</p>
+    <ul class="ticks"><li><svg class="i"><use href="#ok"/></svg>חלונות הגשה בצד אחד או בכמה צדדים</li><li><svg class="i"><use href="#ok"/></svg>דלת אחורית ורצפת אלומיניום</li><li><svg class="i"><use href="#ok"/></svg>מים, חשמל ותאורה לפי הצורך</li></ul>
+    <button class="btn btn-n" type="button" data-t="0">אני רוצה עגלת קפה</button>
+   </div>
+  </article>
+  <article class="cat rev reveal">
+   <div class="car" aria-roledescription="קרוסלה" aria-label="תמונות של פודטראק 4 מטר">
+     <div class="track" tabindex="0"><figure><img src="img/t4-1.jpg" alt="פודטראק לבן עם מסגרת אדומה וחלון פתוח" loading="lazy" width="1200" height="900"></figure><figure><img src="img/t4-2.jpg" alt="פודטראק לבן עם דלפק עץ ומזגן" loading="lazy" width="1200" height="900"></figure><figure><img src="img/t4-3.jpg" alt="פודטראק אדום עם שני חלונות פתוחים" loading="lazy" width="1200" height="900"></figure><figure><img src="img/t4-4.jpg" alt="פודטראק לבן עם חלון ודלת פתוחים" loading="lazy" width="1200" height="900"></figure><figure><img src="img/t4-5.jpg" alt="פודטראק לבן עם גגון רחב פתוח" loading="lazy" width="1200" height="900"></figure><figure><img src="img/t4-6.jpg" alt="פודטראק לבן מאובזר עם מקרר תצוגה ומזגן" loading="lazy" width="1200" height="900"></figure></div>
+     <button class="cb cp" type="button" aria-label="התמונה הקודמת"><svg class="i"><use href="#prev"/></svg></button>
+     <button class="cb cn" type="button" aria-label="התמונה הבאה"><svg class="i"><use href="#next"/></svg></button>
+     <div class="cnt"><span class="cur">1</span> / 6</div>
+     <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+   <div class="ctx">
+    <span class="tag2">FOOD TRUCK</span>
+    <h3>פודטראק 4 מטר</h3>
+    <p class="sz">4 × 2.20 מטר</p>
+    <p>מקום למטבח מלא ולצוות עובד, בגודל שנוח לגרור ולהציב. מתאים להמבורגרים, שווארמה, קינוחים ועוד.</p>
+    <ul class="ticks"><li><svg class="i"><use href="#ok"/></svg>חלון הגשה רחב עם דלפק</li><li><svg class="i"><use href="#ok"/></svg>משטחי נירוסטה ומקום למנדף</li><li><svg class="i"><use href="#ok"/></svg>מזגן, קירור ולוח חשמל</li></ul>
+    <button class="btn btn-n" type="button" data-t="1">אני רוצה פודטראק</button>
+   </div>
+  </article>
+  <article class="cat reveal">
+   <div class="car" aria-roledescription="קרוסלה" aria-label="תמונות של פודטראק גדול 5 מטר">
+     <div class="track" tabindex="0"><figure><img src="img/t5-1.jpg" alt="פודטראק לבן ארוך עם חלון פתוח ותאורת ספוטים" loading="lazy" width="1200" height="900"></figure><figure><img src="img/t5-2.jpg" alt="פודטראק לבן ושחור עם דלפק עץ ארוך" loading="lazy" width="1200" height="900"></figure><figure><img src="img/t5-3.jpg" alt="פודטראק לבן עם מקרר תצוגה וספוטים" loading="lazy" width="1200" height="900"></figure><figure><img src="img/t5-4.jpg" alt="פודטראק בצבע שמנת ושחור בתערוכה" loading="lazy" width="1200" height="900"></figure><figure><img src="img/t5-5.jpg" alt="פודטראק בצבע שמנת עם חלון הגשה מואר" loading="lazy" width="1200" height="900"></figure><figure><img src="img/t5-6.jpg" alt="פודטראק לבן ושחור עם דלפק עץ ודלת פתוחה" loading="lazy" width="1200" height="900"></figure></div>
+     <button class="cb cp" type="button" aria-label="התמונה הקודמת"><svg class="i"><use href="#prev"/></svg></button>
+     <button class="cb cn" type="button" aria-label="התמונה הבאה"><svg class="i"><use href="#next"/></svg></button>
+     <div class="cnt"><span class="cur">1</span> / 6</div>
+     <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+   <div class="ctx">
+    <span class="tag2">FOOD TRUCK XL</span>
+    <h3>פודטראק גדול 5 מטר</h3>
+    <p class="sz">5 × 2.20 מטר</p>
+    <p>למי שצריך מטבח גדול, כמה עמדות עבודה ומקרר תצוגה מול הלקוחות. מתאים למקום קבוע, לאירועים גדולים ולתפריט רחב.</p>
+    <ul class="ticks"><li><svg class="i"><use href="#ok"/></svg>חלון הגשה ארוך עם תאורת ספוטים</li><li><svg class="i"><use href="#ok"/></svg>מקרר תצוגה ודלפק עץ ללקוחות</li><li><svg class="i"><use href="#ok"/></svg>מטבח מלא עם מנדף, כיור ומזגן</li></ul>
+    <button class="btn btn-n" type="button" data-t="1">אני רוצה פודטראק גדול</button>
+   </div>
+  </article>
+  </div>
+  <div class="other reveal">
+   <img src="img/special.jpg" alt="נגרר מיוחד שבנינו בהזמנה" loading="lazy" width="1100" height="825">
+   <div class="tx">
+    <span class="kick" style="color:var(--gold);margin:0">ומה עוד?</span>
+    <h3>נגררי פיצה, קראוונים ונגררים מיוחדים</h3>
+    <p>פתוחים, סגורים, ממותגים או מותאמים אישית לחלוטין. ספרו לנו מה אתם צריכים, ואנחנו נדאג לבנות לכם את זה.</p>
+    <button class="btn btn-o" type="button" data-t="3">ספרו לנו על הרעיון</button>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec gsec" id="gallery">
+ <div class="wrap">
+  <div class="gal-hd2 reveal">
+   <div>
+    <span class="kick">גלריה</span>
+    <h2>העבודות שלנו</h2>
+    <p class="lead">עגלות, פודטראקים ומטבחים שבנינו ללקוחות אמיתיים. לחצו על תמונה כדי לראות אותה בגדול ולדפדף בין כולן.</p>
+   </div>
+   <a class="btn btn-n" href="#quote">רוצה כזה גם<svg class="i"><use href="#ar"/></svg></a>
+  </div>
+  <div class="gal">
+  <button type="button" class="gi" data-i="0" data-full="img/gal-01.jpg" aria-label="הגדלת תמונה: פודטראק בצבע שמנת בתערוכה"><img src="img/gal-01-t.jpg" alt="פודטראק בצבע שמנת בתערוכה" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="1" data-full="img/gal-02.jpg" aria-label="הגדלת תמונה: פודטראק בצבע שמנת בתערוכה, עם הדגל שלנו"><img src="img/gal-02-t.jpg" alt="פודטראק בצבע שמנת בתערוכה, עם הדגל שלנו" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="2" data-full="img/gal-03.jpg" aria-label="הגדלת תמונה: פודטראק ירוק מואר בערב"><img src="img/gal-03-t.jpg" alt="פודטראק ירוק מואר בערב" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="3" data-full="img/gal-04.jpg" aria-label="הגדלת תמונה: פודטראק לבן מאובזר, פתוח מהצד"><img src="img/gal-04-t.jpg" alt="פודטראק לבן מאובזר, פתוח מהצד" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="4" data-full="img/gal-05.jpg" aria-label="הגדלת תמונה: קהל ליד פודטראק באירוע"><img src="img/gal-05-t.jpg" alt="קהל ליד פודטראק באירוע" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="5" data-full="img/gal-06.jpg" aria-label="הגדלת תמונה: העמדה שלנו בתערוכה עם עגלה בטורקיז"><img src="img/gal-06-t.jpg" alt="העמדה שלנו בתערוכה עם עגלה בטורקיז" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="6" data-full="img/gal-07.jpg" aria-label="הגדלת תמונה: פודטראק בטורקיז עם תאורת שרשרת"><img src="img/gal-07-t.jpg" alt="פודטראק בטורקיז עם תאורת שרשרת" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="7" data-full="img/gal-08.jpg" aria-label="הגדלת תמונה: פודטראק בצבע שמנת עם שני חלונות פתוחים"><img src="img/gal-08-t.jpg" alt="פודטראק בצבע שמנת עם שני חלונות פתוחים" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="8" data-full="img/gal-09.jpg" aria-label="הגדלת תמונה: פנים עגלה בעיצוב קרוון עם משטח נירוסטה"><img src="img/gal-09-t.jpg" alt="פנים עגלה בעיצוב קרוון עם משטח נירוסטה" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="9" data-full="img/gal-10.jpg" aria-label="הגדלת תמונה: פודטראק בצבע שמנת מול לקוחות"><img src="img/gal-10-t.jpg" alt="פודטראק בצבע שמנת מול לקוחות" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="10" data-full="img/gal-11.jpg" aria-label="הגדלת תמונה: פודטראק צהוב עם חלון פתוח"><img src="img/gal-11-t.jpg" alt="פודטראק צהוב עם חלון פתוח" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="11" data-full="img/gal-12.jpg" aria-label="הגדלת תמונה: לקוחות בודקים פודטראק"><img src="img/gal-12-t.jpg" alt="לקוחות בודקים פודטראק" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="12" data-full="img/gal-13.jpg" aria-label="הגדלת תמונה: עגלה בצבע מנטה עם רמפה אחורית"><img src="img/gal-13-t.jpg" alt="עגלה בצבע מנטה עם רמפה אחורית" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="13" data-full="img/gal-14.jpg" aria-label="הגדלת תמונה: מבט לתוך פודטראק"><img src="img/gal-14-t.jpg" alt="מבט לתוך פודטראק" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="14" data-full="img/gal-15.jpg" aria-label="הגדלת תמונה: פודטראק ירוק פתוח לרווחה"><img src="img/gal-15-t.jpg" alt="פודטראק ירוק פתוח לרווחה" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="15" data-full="img/gal-16.jpg" aria-label="הגדלת תמונה: פודטראק עם חיפוי עץ"><img src="img/gal-16-t.jpg" alt="פודטראק עם חיפוי עץ" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="16" data-full="img/gal-17.jpg" aria-label="הגדלת תמונה: עגלה מנירוסטה מבריקה בעיצוב קרוון"><img src="img/gal-17-t.jpg" alt="עגלה מנירוסטה מבריקה בעיצוב קרוון" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="17" data-full="img/gal-18.jpg" aria-label="הגדלת תמונה: בתערוכה, ליד פודטראק שבנינו"><img src="img/gal-18-t.jpg" alt="בתערוכה, ליד פודטראק שבנינו" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="18" data-full="img/gal-19.jpg" aria-label="הגדלת תמונה: עגלה ירוקה בסדנה"><img src="img/gal-19-t.jpg" alt="עגלה ירוקה בסדנה" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="19" data-full="img/gal-20.jpg" aria-label="הגדלת תמונה: מבט מהדלת אל מקרר תצוגה"><img src="img/gal-20-t.jpg" alt="מבט מהדלת אל מקרר תצוגה" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="20" data-full="img/gal-21.jpg" aria-label="הגדלת תמונה: פודטראק ירוק עם חלון גדול"><img src="img/gal-21-t.jpg" alt="פודטראק ירוק עם חלון גדול" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="21" data-full="img/gal-22.jpg" aria-label="הגדלת תמונה: קיוסק שחור עם חלון פתוח"><img src="img/gal-22-t.jpg" alt="קיוסק שחור עם חלון פתוח" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="22" data-full="img/gal-23.jpg" aria-label="הגדלת תמונה: פודטראק צהוב בסדנה"><img src="img/gal-23-t.jpg" alt="פודטראק צהוב בסדנה" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="23" data-full="img/gal-24.jpg" aria-label="הגדלת תמונה: נגרר אדום עם תנור"><img src="img/gal-24-t.jpg" alt="נגרר אדום עם תנור" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="24" data-full="img/gal-25.jpg" aria-label="הגדלת תמונה: פודטראק בטורקיז סגור"><img src="img/gal-25-t.jpg" alt="פודטראק בטורקיז סגור" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="25" data-full="img/gal-26.jpg" aria-label="הגדלת תמונה: פודטראק אפור סגור"><img src="img/gal-26-t.jpg" alt="פודטראק אפור סגור" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="26" data-full="img/gal-27.jpg" aria-label="הגדלת תמונה: פודטראק לבן מאחור"><img src="img/gal-27-t.jpg" alt="פודטראק לבן מאחור" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="27" data-full="img/gal-28.jpg" aria-label="הגדלת תמונה: פודטראק ירוק מאחור"><img src="img/gal-28-t.jpg" alt="פודטראק ירוק מאחור" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="28" data-full="img/gal-29.jpg" aria-label="הגדלת תמונה: פודטראק לבן מאחור עם דלת"><img src="img/gal-29-t.jpg" alt="פודטראק לבן מאחור עם דלת" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="29" data-full="img/gal-30.jpg" aria-label="הגדלת תמונה: עגלה לבנה סגורה עם גלגל רזרבי"><img src="img/gal-30-t.jpg" alt="עגלה לבנה סגורה עם גלגל רזרבי" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="30" data-full="img/gal-31.jpg" aria-label="הגדלת תמונה: עגלת מזון אדומה עם חלון הגשה גדול פתוח"><img src="img/gal-31-t.jpg" alt="עגלת מזון אדומה עם חלון הגשה גדול פתוח" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="31" data-full="img/gal-32.jpg" aria-label="הגדלת תמונה: פנים פודטראק: ויטרינת קירור, משטחי נירוסטה ומזגן"><img src="img/gal-32-t.jpg" alt="פנים פודטראק: ויטרינת קירור, משטחי נירוסטה ומזגן" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="32" data-full="img/gal-33.jpg" aria-label="הגדלת תמונה: עגלה ורודה בגימור צבע מלא, מוכנה לאיסוף"><img src="img/gal-33-t.jpg" alt="עגלה ורודה בגימור צבע מלא, מוכנה לאיסוף" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="33" data-full="img/gal-34.jpg" aria-label="הגדלת תמונה: פודטראק לבן־שחור עם דלפק עץ לאורך החלון"><img src="img/gal-34-t.jpg" alt="פודטראק לבן־שחור עם דלפק עץ לאורך החלון" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="34" data-full="img/gal-35.jpg" aria-label="הגדלת תמונה: קיוסק נייד לבן עם שני חלונות הגשה פתוחים"><img src="img/gal-35-t.jpg" alt="קיוסק נייד לבן עם שני חלונות הגשה פתוחים" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="35" data-full="img/gal-36.jpg" aria-label="הגדלת תמונה: מטבח מקצועי בפודטראק: מנדף, כיריים, כיור ומקררים"><img src="img/gal-36-t.jpg" alt="מטבח מקצועי בפודטראק: מנדף, כיריים, כיור ומקררים" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="36" data-full="img/gal-37.jpg" aria-label="הגדלת תמונה: פודטראק תכלת, מבט מאחור עם דלת כניסה"><img src="img/gal-37-t.jpg" alt="פודטראק תכלת, מבט מאחור עם דלת כניסה" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="37" data-full="img/gal-38.jpg" aria-label="הגדלת תמונה: פודטראק לבן עם תאורת ספוטים מעל חלון ההגשה"><img src="img/gal-38-t.jpg" alt="פודטראק לבן עם תאורת ספוטים מעל חלון ההגשה" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="38" data-full="img/gal-39.jpg" aria-label="הגדלת תמונה: עגלה ירוקה עם רמפה אחורית ומדף הגשה"><img src="img/gal-39-t.jpg" alt="עגלה ירוקה עם רמפה אחורית ומדף הגשה" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="39" data-full="img/gal-40.jpg" aria-label="הגדלת תמונה: מבט מהדלת אל פנים פודטראק מאובזר"><img src="img/gal-40-t.jpg" alt="מבט מהדלת אל פנים פודטראק מאובזר" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="40" data-full="img/gal-41.jpg" aria-label="הגדלת תמונה: פודטראק לבן עם שני חלונות הגשה ודלת צד"><img src="img/gal-41-t.jpg" alt="פודטראק לבן עם שני חלונות הגשה ודלת צד" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="41" data-full="img/gal-42.jpg" aria-label="הגדלת תמונה: פודטראק אפור עם כלוב אחסון ומזגן על הרתמה"><img src="img/gal-42-t.jpg" alt="פודטראק אפור עם כלוב אחסון ומזגן על הרתמה" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="42" data-full="img/gal-43.jpg" aria-label="הגדלת תמונה: עגלת קפה לבנה בחצר הסדנה, חלון ההגשה פתוח"><img src="img/gal-43-t.jpg" alt="עגלת קפה לבנה בחצר הסדנה, חלון ההגשה פתוח" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="43" data-full="img/gal-44.jpg" aria-label="הגדלת תמונה: פודטראק לבן עם מסגרת אדומה"><img src="img/gal-44-t.jpg" alt="פודטראק לבן עם מסגרת אדומה" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="44" data-full="img/gal-45.jpg" aria-label="הגדלת תמונה: עגלה ירוקה אחרי צביעה בתוך הסדנה"><img src="img/gal-45-t.jpg" alt="עגלה ירוקה אחרי צביעה בתוך הסדנה" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="45" data-full="img/gal-46.jpg" aria-label="הגדלת תמונה: פודטראק לבן עם מזגן וויטרינה, חלון ההגשה פתוח"><img src="img/gal-46-t.jpg" alt="פודטראק לבן עם מזגן וויטרינה, חלון ההגשה פתוח" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="46" data-full="img/gal-47.jpg" aria-label="הגדלת תמונה: פנים עגלה: רצפת אלומיניום וחלון הגשה"><img src="img/gal-47-t.jpg" alt="פנים עגלה: רצפת אלומיניום וחלון הגשה" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="47" data-full="img/gal-48.jpg" aria-label="הגדלת תמונה: פודטראק ירוק עם שני חלונות הגשה פתוחים"><img src="img/gal-48-t.jpg" alt="פודטראק ירוק עם שני חלונות הגשה פתוחים" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="48" data-full="img/gal-49.jpg" aria-label="הגדלת תמונה: פודטראק לבן־אפור עם חלונות הגשה פתוחים"><img src="img/gal-49-t.jpg" alt="פודטראק לבן־אפור עם חלונות הגשה פתוחים" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="49" data-full="img/gal-50.jpg" aria-label="הגדלת תמונה: פודטראק לבן על סרן כפול עם גלגל רזרבי"><img src="img/gal-50-t.jpg" alt="פודטראק לבן על סרן כפול עם גלגל רזרבי" width="480" height="480" loading="lazy" decoding="async"></button>
+  </div>
+  <p class="gal-note center"><b>רוצים לראות מקרוב?</b> אפשר לתאם ביקור בסדנה ולראות פודטראקים בעבודה.</p>
+ </div>
+</section>
+
+<section class="sec navy" id="process">
+ <div class="wrap">
+  <div class="reveal">
+   <span class="kick">תהליך העבודה</span>
+   <h2>כך נבנה יחד את הפודטראק שמתאים לך בדיוק</h2>
+   <p class="lead">אתם מביאים את הרעיון, אנחנו הופכים אותו לפודטראק מוכן לעבודה, שלב אחרי שלב.</p>
+  </div>
+  <ol class="steps">
+   <li class="reveal"><span class="n">1</span><h3>פגישת אפיון והתאמה</h3><p>נפגשים, לומדים את העסק שלכם ומגדירים בדיוק איזה פודטראק יעבוד בשבילכם מהיום הראשון.</p></li>
+   <li class="reveal"><span class="n">2</span><h3>תכנון מותאם אישית</h3><p>מכינים סקיצה מדויקת ומסדרים את המרחב כך שכל ציוד, מערכת ואזור עבודה יהיו במקום הנכון.</p></li>
+   <li class="reveal"><span class="n">3</span><h3>שלב הבנייה</h3><p>מקימים את המבנה, מרתכים ומתקינים מערכות מים וחשמל. צובעים ומרכיבים לפי סטנדרטים גבוהים, כדי שיחזיק לאורך זמן.</p></li>
+   <li class="reveal"><span class="n">4</span><h3>גימור ובדיקות</h3><p>עוברים על כל פרט, משלימים התקנות, בודקים שהכול עובד חלק ומסדרים את האישורים, כדי שתפתחו בלי דאגות.</p></li>
+   <li class="reveal"><span class="n">5</span><h3>מסירה וליווי מתמשך</h3><p>מוסרים לכם את הפודטראק בליווי אישי ונשארים זמינים גם אחרי, לכל שאלה, שדרוג או צורך חדש.</p></li>
+  </ol>
+  <div class="proc-cta"><a class="btn btn-o" href="#quote">בואו נתחיל<svg class="i"><use href="#ar"/></svg></a></div>
+ </div>
+</section>
+
+<section class="sec" id="inside">
+ <div class="wrap inside">
+  <div class="reveal">
+   <div class="car" aria-roledescription="קרוסלה" aria-label="תמונות מבפנים">
+     <div class="track" tabindex="0"><figure><img src="img/in-1.jpg" alt="מטבח פודטראק עם מנדף, כיור ומשטחי נירוסטה" loading="lazy" width="1200" height="900"></figure><figure><img src="img/in-2.jpg" alt="פנים פודטראק מואר עם משטחי עבודה" loading="lazy" width="1200" height="900"></figure><figure><img src="img/in-3.jpg" alt="פנים פודטראק עם מקרר, מסחטת מיצים ומשטחי נירוסטה" loading="lazy" width="1200" height="900"></figure><figure><img src="img/in-4.jpg" alt="מבט מהדלת על מקרר תצוגה ומטבח" loading="lazy" width="1200" height="900"></figure><figure><img src="img/in-5.jpg" alt="פנים פודטראק עם מזגן ורצפת אלומיניום" loading="lazy" width="1200" height="900"></figure><figure><img src="img/in-6.jpg" alt="מבט מהדלת על מקררים ומשטחי עבודה" loading="lazy" width="1200" height="900"></figure></div>
+     <button class="cb cp" type="button" aria-label="התמונה הקודמת"><svg class="i"><use href="#prev"/></svg></button>
+     <button class="cb cn" type="button" aria-label="התמונה הבאה"><svg class="i"><use href="#next"/></svg></button>
+     <div class="cnt"><span class="cur">1</span> / 6</div>
+     <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+  </div>
+  <div class="reveal">
+   <span class="kick">מה יש בפנים</span>
+   <h2>הכול מתוכנן סביב העבודה שלכם</h2>
+   <p class="lead">כל פודטראק נבנה בסטנדרט גבוה, מהשלד דרך הציפויים ועד הגימור הסופי. אלה המערכות שאנחנו מתקינים לפי הצורך שלכם:</p>
+   <ul class="feat">
+    <li><svg class="i"><use href="#i-water"/></svg>מערכת מים וכיור</li>
+    <li><svg class="i"><use href="#i-bolt"/></svg>לוח חשמל ותאורה</li>
+    <li><svg class="i"><use href="#i-fan"/></svg>מזגן</li>
+    <li><svg class="i"><use href="#i-snow"/></svg>מקררי עבודה ותצוגה</li>
+    <li><svg class="i"><use href="#i-box"/></svg>משטחי נירוסטה</li>
+    <li><svg class="i"><use href="#i-grid"/></svg>רצפת אלומיניום</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="sec bg" id="why">
+ <div class="wrap">
+  <div class="center reveal">
+   <span class="kick">למה אנחנו</span>
+   <h2>למה לבחור דווקא בנו?</h2>
+  </div>
+  <div class="why">
+   <div class="reveal"><svg class="i"><use href="#w-gov"/></svg><h3>יצרן מורשה משרד התחבורה</h3><p>אנחנו יצרן מורשה של משרד התחבורה, כך שאתם קונים ממי שעומד בדרישות שלו.</p></div>
+   <div class="reveal"><svg class="i"><use href="#w-heart"/></svg><h3>עסק משפחתי עם נשמה</h3><p>יחס אישי, הקשבה אמיתית ועשייה מכל הלב, כאילו זה היה הפודטראק שלנו.</p></div>
+   <div class="reveal"><svg class="i"><use href="#w-help"/></svg><h3>שירות שנשאר גם אחרי</h3><p>לכל שאלה, תיקון או שדרוג, תמיד יש לכם עם מי לדבר.</p></div>
+   <div class="reveal"><svg class="i"><use href="#w-shield"/></svg><h3>איכות ללא פשרות</h3><p>חומרים חזקים ותכנון מדויק. שמים לב לכל פרט, גם לקטן ביותר.</p></div>
+   <div class="reveal"><svg class="i"><use href="#w-ruler"/></svg><h3>התאמה אישית אמיתית</h3><p>בלי תבניות. כל פרויקט נבנה בדיוק לפי מה שאתם צריכים.</p></div>
+   <div class="reveal"><svg class="i"><use href="#w-star"/></svg><h3>מוצר כחול לבן</h3><p>הכול מיוצר כאן, מתוך גאווה אמיתית בתעשייה מקומית.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec navy" id="about">
+ <div class="wrap about">
+  <div class="ph reveal"><img src="img/about.jpg" alt="אליה מדבר עם לקוח ליד פודטראק" loading="lazy" width="1400" height="788"></div>
+  <div class="tx reveal">
+   <span class="kick">קצת עלינו</span>
+   <h2>האיש מאחורי הגלגלים</h2>
+   <p>אליה, בעל ניסיון עשיר בבניית פתרונות ניידים לעסקים, הקים את "אליה נגררים" מתוך חזון להפוך כל רעיון לעסק נייד פעיל. כל פודטראק שיוצא מהסדנה שלנו עובר דרך הלב, הידיים והמקצועיות של צוות קטן ואיכותי שמבין עסקים.</p>
+   <p>"אליה נגררים" הוא עסק משפחתי קטן שנולד מתוך אהבה לעשייה, לחומר ולחיבור עמוק לארץ ישראל. אנחנו מתמחים בייצור קראוונים, פודטראקים ונגררים לפי דרישה, וכל פרויקט נבנה בסטנדרט הגבוה ביותר.</p>
+   <div class="sig">אליה נגררים וקראוונים</div>
+  </div>
+ </div>
+</section>
+
+<section class="sec bg" id="reviews">
+ <div class="wrap">
+  <div class="center reveal">
+   <span class="kick">לקוחות ממליצים</span>
+   <h2>מה אומרים מי שכבר עובדים איתנו</h2>
+  </div>
+  <div class="quotes">
+   <figure class="q reveal" style="margin:0"><div class="mk">&ldquo;</div><div class="stars" aria-hidden="true">★★★★★</div><p>בדקתי מספר יצרנים בשוק עד שהגעתי לאליה. פגשתי אדם שראה אותי ואת הרצונות שלי. קיבלתי שירות מדהים עם הרבה הקשבה ורצון לתת את התמורה הכי טובה שיש. מקצוענות ברמה גבוהה ללא פשרות. ממליץ ואמליץ בחום!</p><figcaption class="who">רועי א.</figcaption></figure>
+   <figure class="q reveal" style="margin:0"><div class="mk">&ldquo;</div><div class="stars" aria-hidden="true">★★★★★</div><p>הפודטראק נוסע חלק, נראה מדהים ועושה רושם בכל מקום שאנחנו מגיעים אליו! מהרגע הראשון קיבלנו שירות מדויק, סבלני ומקצועי. תודה על הליווי, ההקשבה והאיכות ברמה הכי גבוהה שיש.</p><figcaption class="who">אמגד</figcaption></figure>
+   <figure class="q reveal" style="margin:0"><div class="mk">&ldquo;</div><div class="stars" aria-hidden="true">★★★★★</div><p>הפודטראק שלנו מלווה את החיילים בשטח. הבנייה האיכותית והרמה הגבוהה מאפשרות לנו להמשיך למלא אותם בשמחה ובאנרגיה טובה, יום אחרי יום!</p><figcaption class="who">פודטראק לחיילים</figcaption></figure>
+   <figure class="q reveal" style="margin:0"><div class="mk">&ldquo;</div><div class="stars" aria-hidden="true">★★★★★</div><p>זכינו לעשות איתו אירועים והיום יש לנו מקום קבוע בעתניאל. עזרת לנו מאוד בחלוקת מדפים, שטחי עבודה ומיקום, והניסיון שלך עזר לנו לדעת איזה ציוד לרכוש. ממליצים בחום.</p><figcaption class="who">קאזה דה פריפאס</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="faq">
+ <div class="wrap">
+  <div class="center reveal">
+   <span class="kick">שאלות נפוצות</span>
+   <h2>שאלות שאנחנו שומעים הרבה</h2>
+  </div>
+  <div class="faq">
+   <details class="reveal"><summary>אפשר לבנות פודטראק בדיוק לפי העסק שלי?<span class="pm" aria-hidden="true">+</span></summary><p>כן, זה בדיוק מה שאנחנו עושים. אנחנו לא עובדים לפי תבניות. מתחילים בפגישת אפיון, מכינים סקיצה ובונים לפי הציוד, התפריט וצורת העבודה שלכם.</p></details>
+   <details class="reveal"><summary>מה אפשר להכניס לפודטראק?<span class="pm" aria-hidden="true">+</span></summary><p>מערכת מים וכיור, לוח חשמל ותאורה, מזגן, מקררי עבודה ותצוגה, משטחי נירוסטה, מנדף, מיתוג וצבע. בוחרים יחד מה נכון לעסק שלכם.</p></details>
+   <details class="reveal"><summary>אתם עוזרים גם עם האישורים?<span class="pm" aria-hidden="true">+</span></summary><p>כן. בשלב הגימור והבדיקות אנחנו מסדרים את האישורים, כדי שתוכלו לפתוח את העסק בלי דאגות.</p></details>
+   <details class="reveal"><summary>מה קורה אחרי שהפודטראק נמסר?<span class="pm" aria-hidden="true">+</span></summary><p>אנחנו נשארים זמינים. לכל שאלה, תיקון או שדרוג יש לכם עם מי לדבר.</p></details>
+   <details class="reveal"><summary>איך מקבלים הצעת מחיר?<span class="pm" aria-hidden="true">+</span></summary><p>ממלאים את הטופס למטה או שולחים הודעה בוואטסאפ. אנחנו חוזרים אליכם, שומעים מה אתם צריכים ובונים הצעה מותאמת אישית.</p></details>
+   <details class="reveal"><summary>איפה אתם נמצאים?<span class="pm" aria-hidden="true">+</span></summary><p>הסדנה שלנו באשקלון, ואנחנו בונים ללקוחות מכל הארץ. אפשר לתאם ביקור ולראות פודטראקים מקרוב.</p></details>
+  </div>
+ </div>
+</section>
+
+
+
+<dialog id="lb" aria-label="תמונה בגדול">
+ <img id="lbi" alt="">
+ <button type="button" class="lbx" id="lbx" aria-label="סגירה">✕</button>
+ <button type="button" class="lbn lbp" id="lbp" aria-label="התמונה הקודמת"><svg class="i"><use href="#prev"/></svg></button>
+ <button type="button" class="lbn lbnx" id="lbn" aria-label="התמונה הבאה"><svg class="i"><use href="#next"/></svg></button>
+ 
+</dialog>
+
+<section class="sec navy" id="quote">
+ <div class="wrap qwrap">
+  <div class="qside reveal">
+   <span class="kick">צור קשר</span>
+   <h2>רוצים הצעת מחיר מותאמת אישית?</h2>
+   <p>ספרו לנו בכמה קליקים מה אתם מחפשים. ההודעה נפתחת אצלכם בוואטסאפ, ואנחנו חוזרים אליכם.</p>
+   <div class="contact">
+    <a href="tel:+972526515770"><svg class="i f"><use href="#ph"/></svg><span class="ltr">052-6515770</span></a>
+    <a href="tel:+972548758577"><svg class="i f"><use href="#ph"/></svg><span class="ltr">054-8758577</span></a>
+    <a href="https://wa.me/972526515770" target="_blank" rel="noopener"><svg class="i f"><use href="#wa"/></svg>הודעה בוואטסאפ</a>
+    <a href="#faq"><svg class="i"><use href="#pin"/></svg>הסדנה באשקלון</a>
+   </div>
+  </div>
+  <form id="qf" class="reveal" novalidate>
+   <fieldset>
+    <legend>מה תרצו לבנות?</legend>
+    <div class="chips">
+     <input type="radio" name="type" id="t0" value="עגלת קפה" checked><label for="t0">עגלת קפה</label>
+     <input type="radio" name="type" id="t1" value="פודטראק"><label for="t1">פודטראק</label>
+     <input type="radio" name="type" id="t2" value="נגרר פיצה"><label for="t2">נגרר פיצה</label>
+     <input type="radio" name="type" id="t3" value="משהו אחר"><label for="t3">משהו אחר</label>
+    </div>
+   </fieldset>
+   <fieldset>
+    <legend>מה חשוב שיהיה בפנים? <span style="font-weight:500;color:var(--muted)">(אפשר לבחור כמה)</span></legend>
+    <div class="chips">
+     <input type="checkbox" id="n0" value="מים"><label for="n0">מים</label>
+     <input type="checkbox" id="n1" value="חשמל"><label for="n1">חשמל</label>
+     <input type="checkbox" id="n2" value="מזגן"><label for="n2">מזגן</label>
+     <input type="checkbox" id="n3" value="קירור"><label for="n3">קירור</label>
+     <input type="checkbox" id="n4" value="מנדף"><label for="n4">מנדף</label>
+     <input type="checkbox" id="n5" value="מיתוג וצבע"><label for="n5">מיתוג וצבע</label>
+    </div>
+   </fieldset>
+   <div class="row">
+    <div class="fld"><label for="fName">שם</label><input id="fName" name="name" autocomplete="name" placeholder="איך קוראים לכם?"></div>
+    <div class="fld"><label for="fPhone">טלפון</label><input id="fPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="050-0000000" dir="ltr" style="text-align:right"></div>
+   </div>
+   <div class="fld"><label for="fNote">ספרו לנו על הרעיון <span style="font-weight:500;color:var(--muted)">(לא חובה)</span></label><textarea id="fNote" name="note" placeholder="למשל: קפה ומאפים לאירועים, עובד לבד, צריך מקום לשני מקררים"></textarea></div>
+   <a id="send" class="btn" href="https://wa.me/972526515770" target="_blank" rel="noopener"><svg class="i f"><use href="#wa"/></svg>שליחה בוואטסאפ</a>
+   <div class="err" id="err" role="alert"></div>
+   <p class="fine">בלי התחייבות. נחזור אליכם בהקדם.</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="ft">
+   <a class="lg" href="#top" aria-label="לראש העמוד"><img src="img/logo.png" alt="אליה נגררים וקראוונים" width="480" height="164" loading="lazy"></a>
+   <ul>
+    <li><a href="#models">הפודטראקים</a></li>
+    <li><a href="#process">תהליך העבודה</a></li>
+    <li><a href="#about">קצת עלינו</a></li>
+    <li><a href="#gallery">גלריה</a></li>
+    <li><a href="#quote">צור קשר</a></li>
+   </ul>
+   <div>אליה קראוונים ונגררים בע״מ · אשקלון · <a class="ltr" href="tel:+972526515770">052-6515770</a> · <a class="ltr" href="tel:+972548758577">054-8758577</a></div>
+  </div>
+  <div class="copy">© אליה נגררים וקראוונים. פודטראקים, עגלות קפה ונגררים בהתאמה אישית, ייצור כחול לבן.</div>
+ </div>
+</footer>
+
+<button type="button" class="vz-fab" id="vzFab" aria-haspopup="dialog"><span class="vz-ic"><svg class="i" viewBox="0 0 24 24"><path d="M12 2.8 20.5 7.5v9L12 21.2 3.5 16.5v-9z"/><path d="M3.5 7.5 12 12.2l8.5-4.7M12 12.2v9"/></svg></span><span>הדמיה בתלת־ממד<span class="vz-l2"> לפודטראק שלכם</span></span></button>
+<div class="vz-peek" id="vzPeek" role="dialog" aria-label="הדמיה בתלת־ממד" hidden>
+ <button type="button" class="vz-px" id="vzPeekX" aria-label="סגירה">✕</button>
+ <b>איך ייראה הפודטראק שלכם?</b>
+ <p>בנו אותו בתלת־ממד תוך דקה: גודל, צבע, ציוד ושם העסק. אפשר לסובב ולראות אותו מכל כיוון.</p>
+ <button type="button" class="btn btn-o" id="vzPeekGo">לבניית הדמיה בתלת־ממד, לחצו כאן</button>
+</div>
+<dialog class="vz" id="vz" aria-label="הדמיה בתלת־ממד">
+ <div class="vz-hd">
+  <div class="vz-av"><img src="img/logo.png" alt="" width="36" height="36"></div>
+  <div><b>הדמיה בתלת־ממד</b><small>אליה נגררים וקראוונים</small></div>
+  <button type="button" class="vz-x" id="vzX" aria-label="סגירה">✕</button>
+ </div>
+ <div class="vz-main">
+  <div class="vz-stage" id="vzStage">
+   <div class="vz-cv" id="vzCv"></div>
+   <div class="vz-load" id="vzLoad"><span class="vz-spin"></span><span>טוען את הנגרר בתלת־ממד…</span></div>
+   <div class="vz-views" id="vzViews" role="group" aria-label="זווית צפייה"><button type="button" data-v="out" aria-pressed="true">חוץ</button><button type="button" data-v="in" aria-pressed="false">פנים</button><button type="button" data-v="top" aria-pressed="false">מלמעלה</button></div>
+   <button type="button" class="vz-full" id="vzFull" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span>מסך מלא</span></button>
+   <div class="vz-hint" id="vzHint">גררו כדי לסובב · צבטו לזום</div>
+   <div class="vz-tag" id="vzTag">4 × 2.20 מטר</div>
+  </div>
+  <div class="vz-chat">
+   <div class="vz-log" id="vzLog" aria-live="polite"></div>
+   <div class="vz-ans" id="vzAns"></div>
+  </div>
+ </div>
+</dialog>
+
+<div class="bar" id="bar">
+ <a class="btn call" href="tel:+972526515770"><svg class="i f"><use href="#ph"/></svg>חייגו</a>
+ <a class="btn wa" href="https://wa.me/972526515770" target="_blank" rel="noopener"><svg class="i f"><use href="#wa"/></svg>הצעת מחיר בוואטסאפ</a>
+</div>
+
+<script>
+{
+const WA='972526515770';
+const $=i=>document.getElementById(i);
+const msg=()=>{
+ const type=document.querySelector('input[name=type]:checked')?.value||'';
+ const need=[...document.querySelectorAll('.chips input[type=checkbox]:checked')].map(x=>x.value);
+ const lines=['היי, הגעתי מהאתר ואשמח להצעת מחיר.','מה אני רוצה לבנות: '+type];
+ if(need.length)lines.push('חשוב שיהיה: '+need.join(', '));
+ if($('fNote').value.trim())lines.push('על הרעיון: '+$('fNote').value.trim());
+ if($('fName').value.trim())lines.push('שם: '+$('fName').value.trim());
+ if($('fPhone').value.trim())lines.push('טלפון: '+$('fPhone').value.trim());
+ return lines.join('\n');
+};
+const upd=()=>{$('send').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg())};
+$('qf').addEventListener('input',()=>{upd();$('err').textContent=''});
+$('qf').addEventListener('change',upd);
+$('qf').addEventListener('submit',e=>e.preventDefault());
+$('send').addEventListener('click',e=>{
+ if(!$('fName').value.trim()||$('fPhone').value.replace(/\D/g,'').length<9){e.preventDefault();$('err').textContent='כדי שנוכל לחזור אליכם, מלאו שם וטלפון.';($('fName').value.trim()?$('fPhone'):$('fName')).focus();return}
+ /* כאן יתווסף אירוע Lead לפיקסל של מטא ושמירת הליד ב-CRM */
+});
+const smooth=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
+document.querySelectorAll('button[data-t]').forEach(b=>b.addEventListener('click',()=>{$('t'+b.dataset.t).checked=true;upd();$('quote').scrollIntoView({behavior:smooth()})}));
+upd();
+
+/* carousels: fast slide, follows the finger */
+document.querySelectorAll('.car').forEach(c=>{
+ const tr=c.querySelector('.track'),cur=c.querySelector('.cur'),dots=[...c.querySelectorAll('.dots i')],n=tr.children.length;let k=0;
+ const pos=(dx=0)=>{tr.style.transform='translateX(calc('+(k*100)+'% + '+dx+'px))'};
+ const go=j=>{k=(j+n)%n;tr.classList.remove('drag');pos();cur.textContent=k+1;dots.forEach((d,i)=>d.classList.toggle('on',i===k))};
+ c.querySelector('.cn').addEventListener('click',()=>go(k+1));
+ c.querySelector('.cp').addEventListener('click',()=>go(k-1));
+ dots.forEach((d,i)=>d.addEventListener('click',()=>go(i)));
+ tr.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();go(k+1)}if(e.key==='ArrowRight'){e.preventDefault();go(k-1)}});
+ let x0=null,y0=0,dx=0,lock=0;
+ tr.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY;dx=0;lock=0},{passive:true});
+ tr.addEventListener('touchmove',e=>{if(x0===null)return;const mx=e.touches[0].clientX-x0,my=e.touches[0].clientY-y0;
+  if(!lock)lock=Math.abs(mx)>Math.abs(my)?1:2; if(lock!==1)return; dx=mx;tr.classList.add('drag');pos(dx)},{passive:true});
+ tr.addEventListener('touchend',()=>{if(x0===null)return;x0=null;if(lock===1&&Math.abs(dx)>40)go(dx>0?k+1:k-1);else go(k)});
+ go(0);
+});
+
+/* gallery lightbox */
+const lb=$('lb'),lbi=$('lbi'),gis=[...document.querySelectorAll('.gi')];let gk=0;
+const show=k=>{gk=(k+gis.length)%gis.length;const im=gis[gk].querySelector('img');lbi.src=gis[gk].dataset.full;lbi.alt=im.alt;[1,-1].forEach(d=>{new Image().src=gis[(gk+d+gis.length)%gis.length].dataset.full})};
+gis.forEach((b,k)=>b.addEventListener('click',()=>{show(k);if(lb.showModal)lb.showModal();else lb.setAttribute('open','')}));
+$('lbx').addEventListener('click',()=>lb.close());
+$('lbn').addEventListener('click',()=>show(gk+1));
+$('lbp').addEventListener('click',()=>show(gk-1));
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(gk+1);if(e.key==='ArrowRight')show(gk-1)});
+let tx=null;lb.addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
+lb.addEventListener('touchend',e=>{if(tx===null)return;const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)show(d>0?gk+1:gk-1);tx=null});
+
+const bar=$('bar'),hero=document.querySelector('.hero'),quote=$('quote');
+let heroIn=true,quoteIn=false;
+const sync=()=>bar.classList.toggle('on',!heroIn&&!quoteIn);
+new IntersectionObserver(([e])=>{heroIn=e.isIntersecting;sync()}).observe(hero);
+new IntersectionObserver(([e])=>{quoteIn=e.isIntersecting;sync()},{threshold:.15}).observe(quote);
+
+const rv=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window){
+ const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+ rv.forEach(el=>ro.observe(el));
+}else rv.forEach(el=>el.classList.add('in'));
+}
+</script>
+<script>
+/* 3D visualization chat */
+{
+const WA='972526515770',NS='http://www.w3.org/2000/svg';
+const $=i=>document.getElementById(i);
+const dlg=$('vz'),log=$('vzLog'),ans=$('vzAns'),fab=$('vzFab'),peek=$('vzPeek');
+const SELL=[['coffee','עגלת קפה'],['food','אוכל רחוב והמבורגרים'],['pizza','פיצה'],['sweet','גלידה וקינוחים'],['other','משהו אחר']];
+const SIZES=[['3','3 × 1.8 מטר','1.8'],['4','4 × 2.20 מטר','2.20'],['5','5 × 2.20 מטר','2.20'],['?','עוד לא יודע','']];
+const DIM={'3':[3,1.8],'4':[4,2.2],'5':[5,2.2],'?':[4,2.2]};
+const COLORS=[['לבן','#f5f5f2'],['שמנת','#eee0c2'],['שחור','#202329'],['אפור','#8b929b'],['ירוק מנטה','#a3d8bb'],['טורקיז','#2fb3ad'],['צהוב','#f4c534'],['אדום','#d43b30'],['ורוד','#f3a9c4'],['כחול','#244f9c']];
+const EQ=[['hood','מנדף'],['fridge','מקרר'],['vitrine','ויטרינת קירור'],['sink','כיורים'],['coffee','מכונת קפה'],['oven','תנור פיצה'],['grill','כיריים וגריל'],['ac','מזגן'],['lights','תאורת ספוטים'],['wood','דלפק עץ']];
+const PRE={coffee:['coffee','vitrine','sink','lights'],food:['hood','grill','fridge','sink'],pizza:['oven','hood','fridge','sink'],sweet:['vitrine','fridge','sink','lights'],other:['fridge','sink']};
+let st={},busy=false,api=null,loading=null,no3d=false;
+const hex=n=>(COLORS.find(c=>c[0]===n)||COLORS[0])[1];
+const lbl=(arr,k)=>(arr.find(a=>a[0]===k)||[])[1]||'';
+const scroll=()=>{log.scrollTop=log.scrollHeight};
+const bubble=(who,text,wide)=>{const d=document.createElement('div');d.className='vz-b '+who+(wide?' wide':'');if(text!=null)d.textContent=text;log.appendChild(d);scroll();return d};
+const say=(text,cb,delay=520)=>{busy=true;ans.replaceChildren();const t=bubble('bot');t.innerHTML='<span class="vz-dots"><i></i><i></i><i></i></span>';
+ setTimeout(()=>{t.textContent=text;busy=false;scroll();cb&&cb()},matchMedia('(prefers-reduced-motion:reduce)').matches?60:delay)};
+const mk=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
+const chips=(list,onPick,opts={})=>{const w=mk('div','vz-ch');list.forEach(([k,t,c])=>{const b=mk('button');b.type='button';
+ if(opts.swatch){const s=mk('span','sw');s.style.background=c;b.appendChild(s)}b.appendChild(document.createTextNode(t));
+ if(opts.multi){b.setAttribute('aria-pressed',opts.sel.includes(k));b.onclick=()=>{const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);on?opts.sel.push(k):opts.sel.splice(opts.sel.indexOf(k),1);opts.onChange&&opts.onChange()}}
+ else b.onclick=()=>{if(!busy)onPick(k,t)};w.appendChild(b)});ans.replaceChildren(w);return w};
+const row=(...btns)=>{const r=mk('div','vz-row');btns.forEach(b=>r.appendChild(b));ans.appendChild(r);return r};
+const btn=(cls,txt,fn)=>{const b=mk('button','btn '+cls,txt);b.type='button';b.onclick=fn;return b};
+
+/* 3D stage */
+const stage=$('vzStage'),cv=$('vzCv'),load=$('vzLoad'),hint=$('vzHint'),tag=$('vzTag'),views=$('vzViews'),full=$('vzFull');
+const spec=()=>{const d=DIM[st.size||'4'];return{L:d[0],W:d[1],color:hex(st.color||'לבן'),eq:[...(st.eq||[])],biz:st.biz||'',sell:st.sell||''}};
+const upd3=p=>{if(api)api.set(p||spec())};
+const setTag=()=>{const d=DIM[st.size||'4'];tag.textContent=(st.size==='?'?'גודל לבחירה · ':'')+d[0]+' × '+(d[1]===1.8?'1.8':'2.20')+' מטר'};
+const setView=v=>{[...views.children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));if(api)api.view(v)};
+views.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setView(b.dataset.v)});
+full.addEventListener('click',()=>{const on=!dlg.classList.contains('full');dlg.classList.toggle('full',on);full.setAttribute('aria-pressed',on);full.querySelector('span').textContent=on?'חזרה לשאלות':'מסך מלא';full.setAttribute('aria-label',on?'חזרה לשאלות':'מסך מלא')});
+const goNo3d=()=>{no3d=true;dlg.classList.add('no3d')};
+const boot=()=>{
+ if(api||loading)return loading;
+ loading=new Promise(res=>{
+  const make=()=>{try{if(!window.VZ3D||!VZ3D.supported())throw 0;api=VZ3D.create(cv,spec());if(dlg.open)api.resume();load.classList.add('off');setTimeout(()=>hint.classList.add('off'),5000)}catch(e){goNo3d()}res()};
+  if(window.VZ3D)return make();
+  const s=document.createElement('script');s.src='js/vz3d.js';s.async=true;
+  s.onload=()=>(document.fonts&&document.fonts.load?document.fonts.load('900 40px Heebo').catch(()=>0):Promise.resolve()).then(make);
+  s.onerror=()=>{goNo3d();res()};document.head.appendChild(s)});
+ return loading};
+
+const start=()=>{st={eq:[],size:'4',color:'לבן'};log.replaceChildren();setTag();upd3();setView('out');
+ say('היי! מולכם נגרר בתלת־ממד. ענו על כמה שאלות קצרות, והוא ישתנה לפי מה שתבחרו.',()=>say('מה תמכרו בו?',()=>chips(SELL,(k,t)=>{st.sell=k;st.eq=[...(PRE[k]||PRE.other)];upd3();bubble('me',t);qSize()})),380)};
+const qSize=()=>say('איזה גודל מתאים לכם?',()=>chips(SIZES,(k,t)=>{st.size=k;setTag();upd3();bubble('me',t);qColor()}));
+const qColor=()=>say('באיזה צבע?',()=>chips(COLORS.map(([n,c])=>[n,n,c]),(k,t)=>{st.color=k;upd3({color:hex(k)});bubble('me',t);qEq()},{swatch:true}));
+const qEq=()=>{setView('in');say('מה חייב להיות בפנים? סימנו בשבילכם את מה שמתאים בדרך כלל. כל שינוי מופיע מיד בהדמיה.',()=>{if(!st.eq.length)st.eq=[...(PRE[st.sell]||PRE.other)];upd3();
+ chips(EQ,null,{multi:true,sel:st.eq,onChange:()=>upd3()});row(btn('btn-o','המשך',()=>{if(busy)return;bubble('me',st.eq.length?st.eq.map(k=>lbl(EQ,k)).join(', '):'עוד לא החלטתי');qName()}))})};
+const qName=()=>{setView('out');say('איך יקראו לעסק? נכתוב את השם על הנגרר.',()=>{const f=mk('div','vz-f');const i=mk('input','vz-in');i.id='vzBiz';i.maxLength=22;i.placeholder='לדוגמה: הקפה של דני';i.setAttribute('aria-label','שם העסק');f.appendChild(i);ans.replaceChildren(f);
+ i.addEventListener('input',()=>{st.biz=i.value.trim();upd3({biz:st.biz})});
+ const go=()=>{if(busy)return;st.biz=i.value.trim();bubble('me',st.biz||'עוד אין שם');done()};
+ i.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();go()}});
+ row(btn('btn-o','המשך',go),btn('vz-ghost','דלגו',()=>{i.value='';st.biz='';upd3({biz:''});go()}));setTimeout(()=>i.focus({preventScroll:true}),50)})};
+
+/* drawing */
+const el=(tag,a,parent)=>{const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);parent&&parent.appendChild(e);return e};
+const shade=(hex,f)=>{const n=parseInt(hex.slice(1),16);let r=n>>16,g=n>>8&255,b=n&255;const m=f<0?0:255,t=Math.abs(f);r=Math.round(r+(m-r)*t);g=Math.round(g+(m-g)*t);b=Math.round(b+(m-b)*t);return'#'+((1<<24)|(r<<16)|(g<<8)|b).toString(16).slice(1)};
+const lum=hex=>{const n=parseInt(hex.slice(1),16);return(.299*(n>>16)+.587*(n>>8&255)+.114*(n&255))/255};
+const svgDraw=()=>{
+ const col=(COLORS.find(c=>c[0]===st.color)||COLORS[0])[1],dark=shade(col,-.3),ink=lum(col)>.6?'#16213f':'#ffffff';
+ const L=st.size==='?'?4:+st.size,has=k=>st.eq.includes(k);
+ const W=720,H=400,G=322,bw=L*104,bh=L===3?178:200,x0=Math.round((W-bw)/2+36),top=G-44-bh;
+ const s=el('svg',{viewBox:`0 0 ${W} ${H}`,role:'img','aria-label':'הדמיה של הנגרר שבחרתם'});
+ const d=el('defs',{},s);
+ const sky=el('linearGradient',{id:'vzSky',x1:0,y1:0,x2:0,y2:1},d);el('stop',{offset:0,'stop-color':'#dfe9f7'},sky);el('stop',{offset:1,'stop-color':'#f6f3ec'},sky);
+ const bodyG=el('linearGradient',{id:'vzBody',x1:0,y1:0,x2:0,y2:1},d);el('stop',{offset:0,'stop-color':shade(col,.12)},bodyG);el('stop',{offset:1,'stop-color':shade(col,-.08)},bodyG);
+ const inG=el('linearGradient',{id:'vzIn',x1:0,y1:0,x2:0,y2:1},d);el('stop',{offset:0,'stop-color':'#4a4f5c'},inG);el('stop',{offset:1,'stop-color':'#2b2f38'},inG);
+ const glow=el('radialGradient',{id:'vzGlow'},d);el('stop',{offset:0,'stop-color':'#ffd36b','stop-opacity':.9},glow);el('stop',{offset:1,'stop-color':'#ffd36b','stop-opacity':0},glow);
+ el('rect',{width:W,height:H,fill:'url(#vzSky)'},s);
+ el('rect',{y:G,width:W,height:H-G,fill:'#e4ddd0'},s);
+ el('ellipse',{cx:x0+bw/2,cy:G+4,rx:bw/2+40,ry:10,fill:'rgba(0,0,0,.16)'},s);
+ /* drawbar + jockey wheel */
+ el('path',{d:`M${x0} ${G-52} L${x0-78} ${G-40} L${x0} ${G-30}`,fill:'none',stroke:'#3b3f47','stroke-width':6,'stroke-linejoin':'round'},s);
+ el('circle',{cx:x0-82,cy:G-40,r:7,fill:'#2b2e35'},s);
+ el('rect',{x:x0-52,y:G-46,width:6,height:30,fill:'#555b66'},s);el('circle',{cx:x0-49,cy:G-10,r:9,fill:'#2b2e35'},s);
+ /* legs */
+ [x0+14,x0+bw-14].forEach(x=>el('rect',{x:x-3,y:G-44,width:6,height:42,fill:'#6b717c'},s));
+ /* body */
+ el('rect',{x:x0,y:top,width:bw,height:bh,rx:12,fill:'url(#vzBody)',stroke:dark,'stroke-width':2},s);
+ el('rect',{x:x0-4,y:top-8,width:bw+8,height:12,rx:5,fill:dark},s);
+ el('rect',{x:x0,y:top+bh-14,width:bw,height:14,rx:4,fill:shade(col,-.22)},s);
+ el('rect',{x:x0+6,y:G-50,width:bw-12,height:8,fill:'#33363d'},s);
+ /* door on right end */
+ const dw=48,dx=x0+bw-dw-16;
+ el('rect',{x:dx,y:top+22,width:dw,height:bh-40,rx:5,fill:'none',stroke:dark,'stroke-width':2.5},s);
+ el('rect',{x:dx+8,y:top+32,width:dw-16,height:34,rx:3,fill:'#cfe0ef',opacity:.85},s);
+ el('rect',{x:dx+6,y:top+bh/2+10,width:4,height:16,rx:2,fill:dark},s);
+ /* serving window */
+ const wx=x0+24,ww=Math.min(bw-dw-64,L===3?150:L===4?230:300),wy=top+34,wh=Math.round(bh*.44);
+ const ac=has('ac');
+ {
+  el('rect',{x:wx,y:wy,width:ww,height:wh,rx:6,fill:'url(#vzIn)',stroke:dark,'stroke-width':3},s);
+  const cp=el('clipPath',{id:'vzClip'},d);el('rect',{x:wx,y:wy,width:ww,height:wh,rx:6},cp);
+  const g=el('g',{'clip-path':'url(#vzClip)'},s);
+  /* back wall tiles */
+  el('rect',{x:wx,y:wy+wh*.42,width:ww,height:wh*.58,fill:'#5a606d'},g);
+  let ix=wx+10;const floor=wy+wh;
+  if(has('hood')){el('path',{d:`M${wx+ww*.18} ${wy} h${ww*.42} l-14 22 h${-(ww*.42-28)} z`,fill:'#c9ced6',stroke:'#9aa1ab'},g)}
+  if(has('oven')){const cx=ix+34;el('path',{d:`M${cx-30} ${floor-4} v-26 a30 26 0 0 1 60 0 v26 z`,fill:'#b5643c'},g);el('path',{d:`M${cx-13} ${floor-4} v-14 a13 11 0 0 1 26 0 v14 z`,fill:'#ffb347'},g);el('circle',{cx,cy:floor-14,r:22,fill:'url(#vzGlow)'},g);ix+=74}
+  if(has('coffee')){el('rect',{x:ix,y:floor-46,width:46,height:42,rx:4,fill:'#d9dde3'},g);el('rect',{x:ix+6,y:floor-38,width:34,height:8,fill:'#9aa1ab'},g);el('rect',{x:ix+12,y:floor-20,width:8,height:10,rx:2,fill:'#fff'},g);el('rect',{x:ix+26,y:floor-20,width:8,height:10,rx:2,fill:'#fff'},g);ix+=56}
+  if(has('grill')){el('rect',{x:ix,y:floor-18,width:56,height:14,rx:3,fill:'#2a2d33'},g);[10,28,46].forEach(o=>el('path',{d:`M${ix+o} ${floor-22} q4 -8 0 -14 q-4 -6 0 -12`,fill:'none',stroke:'#e8eaee','stroke-width':2,opacity:.7},g));ix+=66}
+  if(has('vitrine')){el('rect',{x:ix,y:floor-34,width:70,height:30,rx:10,fill:'#bfe3f2',opacity:.9,stroke:'#e9f6fc'},g);el('rect',{x:ix+8,y:floor-16,width:16,height:8,rx:3,fill:'#e9a3b8'},g);el('rect',{x:ix+28,y:floor-16,width:16,height:8,rx:3,fill:'#f3d27a'},g);el('rect',{x:ix+48,y:floor-16,width:14,height:8,rx:3,fill:'#a3d39c'},g);ix+=80}
+  if(has('sink')){el('rect',{x:ix,y:floor-12,width:40,height:8,rx:2,fill:'#c3c8d0'},g);el('path',{d:`M${ix+20} ${floor-12} v-18 h10 v6`,fill:'none',stroke:'#e1e4e9','stroke-width':3},g);ix+=50}
+  if(has('fridge')){const fx=wx+ww-44;el('rect',{x:fx,y:wy+8,width:38,height:wh-12,rx:4,fill:'#e7eaee'},g);el('rect',{x:fx+30,y:wy+wh*.3,width:3,height:22,rx:1.5,fill:'#9aa1ab'},g);el('line',{x1:fx,y1:wy+wh*.55,x2:fx+38,y2:wy+wh*.55,stroke:'#c4c9d0'},g)}
+  /* awning */
+  el('path',{d:`M${wx-6} ${wy} L${wx+ww+6} ${wy} L${wx+ww+18} ${wy-38} L${wx-18} ${wy-38} Z`,fill:shade(col,-.12),stroke:dark,'stroke-width':2},s);
+  el('line',{x1:wx+8,y1:wy+wh*.5,x2:wx-10,y2:wy-34,stroke:'#555b66','stroke-width':2.5},s);el('line',{x1:wx+ww-8,y1:wy+wh*.5,x2:wx+ww+10,y2:wy-34,stroke:'#555b66','stroke-width':2.5},s);
+  if(has('lights')){for(let i=0;i<4;i++){const lx=wx+ww*(.15+i*.23);el('path',{d:`M${lx} ${wy-2} l-16 44 h32 z`,fill:'url(#vzGlow)',opacity:.55},s);el('circle',{cx:lx,cy:wy-3,r:3.5,fill:'#ffe9a8'},s)}}
+  /* counter */
+  el('rect',{x:wx-14,y:wy+wh,width:ww+28,height:9,rx:3,fill:has('wood')?'#b27a45':'#cfd4dc',stroke:has('wood')?'#8a5a2e':'#a7aeb8'},s);
+  [wx+10,wx+ww-10].forEach(x=>el('path',{d:`M${x} ${wy+wh+9} l-10 14`,stroke:'#6b717c','stroke-width':2.5},s));
+ }
+ if(ac){const ax=dx-58,ay=top+16;el('rect',{x:ax,y:ay,width:46,height:34,rx:4,fill:'#eef0f3',stroke:'#b8bec7'},s);el('circle',{cx:ax+16,cy:ay+17,r:11,fill:'none',stroke:'#9aa1ab','stroke-width':2},s);el('path',{d:`M${ax+16} ${ay+8} v18 M${ax+7} ${ay+17} h18`,stroke:'#b8bec7'},s);[0,1,2].forEach(i=>el('line',{x1:ax+32,y1:ay+9+i*8,x2:ax+42,y2:ay+9+i*8,stroke:'#b8bec7'},s))}
+ /* name */
+ const nm=st.biz||'השם של העסק שלכם',aw=bw-dw-44,fs=Math.max(15,Math.min(st.biz?28:20,Math.floor(aw/(nm.length*.56)))),ny=wy+wh+36,nt=el('text',{x:x0+aw/2+10,y:ny,'text-anchor':'middle','font-family':'Heebo,Assistant,system-ui,sans-serif','font-weight':900,'font-size':fs,fill:ink,direction:'rtl',opacity:st.biz?1:.5},s);if(st.biz){nt.setAttribute('paint-order','stroke');nt.setAttribute('stroke',shade(col,-.18));nt.setAttribute('stroke-width',3)}nt.textContent=nm;
+ /* wheels */
+ const mid=x0+bw*.52,axles=L===3?[mid]:[mid-30,mid+30];
+ el('path',{d:`M${axles[0]-38} ${G-44} a38 18 0 0 1 ${axles[axles.length-1]-axles[0]+76} 0`,fill:'#2f3238'},s);
+ axles.forEach(x=>{el('circle',{cx:x,cy:G-22,r:24,fill:'#1d1f23'},s);el('circle',{cx:x,cy:G-22,r:12,fill:'#a6adb7'},s);el('circle',{cx:x,cy:G-22,r:4,fill:'#5b616b'},s)});
+ /* dimension */
+ const dy=H-30;el('line',{x1:x0,y1:dy,x2:x0+bw,y2:dy,stroke:'#16213f','stroke-width':1.5},s);[x0,x0+bw].forEach(x=>el('line',{x1:x,y1:dy-7,x2:x,y2:dy+7,stroke:'#16213f','stroke-width':1.5},s));
+ const dt=el('rect',{x:x0+bw/2-58,y:dy-13,width:116,height:26,rx:13,fill:'#16213f'},s);
+ const tt=el('text',{x:x0+bw/2,y:dy+5,'text-anchor':'middle','font-family':'Heebo,system-ui,sans-serif','font-weight':700,'font-size':14,fill:'#fff'},s);tt.textContent=st.size==='?'?'אורך לבחירה':'אורך '+L+' מטר';
+ /* corner tag */
+ const tg=el('text',{x:W-18,y:30,'text-anchor':'start','font-family':'Heebo,system-ui,sans-serif','font-weight':800,'font-size':15,fill:'#16213f',direction:'rtl'},s);tg.textContent='הדמיה ראשונית · אליה נגררים';
+ return s};
+const summary=()=>{const sz=SIZES.find(z=>z[0]===st.size);return[['מה נמכור',lbl(SELL,st.sell)],['גודל',sz?sz[1]:''],['צבע',st.color],['ציוד',st.eq.map(k=>lbl(EQ,k)).join(', ')||'עוד לא נבחר'],['שם העסק',st.biz||'עוד אין']]};
+const done=()=>say(no3d?'הנה ההדמיה הראשונית שלכם:':'זהו, הפודטראק שלכם מוכן! אפשר לסובב אותו עם האצבע ולעבור בין חוץ, פנים ומלמעלה.',()=>{
+ const card=bubble('bot',null,true);card.classList.add('vz-card');
+ if(no3d)card.appendChild(svgDraw());else card.appendChild(mk('b','h','מה בחרתם'));
+ const ul=mk('ul');summary().forEach(([k,v])=>{const li=mk('li');li.appendChild(mk('b',null,k+': '));li.appendChild(document.createTextNode(v));ul.appendChild(li)});card.appendChild(ul);
+ card.appendChild(mk('small',null,'זו הדמיה להמחשה בלבד. את התכנון המדויק נעשה יחד איתכם.'));scroll();
+ setTimeout(()=>say('אהבתם? השאירו שם וטלפון, ונשלח את הפרטים לאליה בוואטסאפ כדי שיחזור אליכם עם תכנון מסודר.',qSend),700)},700);
+const qSend=()=>{const f=mk('div','vz-f'),two=mk('div','vz-two');
+ const n=mk('input','vz-in');n.id='vzName';n.placeholder='שם';n.autocomplete='name';n.setAttribute('aria-label','שם');
+ const p=mk('input','vz-in');p.id='vzPhone';p.type='tel';p.inputMode='tel';p.placeholder='טלפון';p.autocomplete='tel';p.setAttribute('aria-label','טלפון');
+ two.append(n,p);const t=mk('textarea','vz-in');t.id='vzNote';t.rows=2;t.placeholder='עוד משהו שחשוב לכם? (לא חובה)';t.setAttribute('aria-label','הערות');
+ const er=mk('div','vz-err');er.setAttribute('role','alert');f.append(two,t,er);ans.replaceChildren(f);
+ const a=mk('a','btn vz-wa','שליחה בוואטסאפ');a.target='_blank';a.rel='noopener';a.href='https://wa.me/'+WA;
+ const text=()=>{const L=['היי, בניתי הדמיה בתלת־ממד באתר ואשמח לשמוע עוד.',...summary().map(([k,v])=>k+': '+v)];if(t.value.trim())L.push('הערות: '+t.value.trim());L.push('שם: '+n.value.trim(),'טלפון: '+p.value.trim());return L.join('\n')};
+ const upd=()=>{a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(text());er.textContent=''};
+ f.addEventListener('input',upd);upd();
+ a.addEventListener('click',e=>{if(!n.value.trim()||p.value.replace(/\D/g,'').length<9){e.preventDefault();er.textContent='כדי שנוכל לחזור אליכם, מלאו שם וטלפון.';(n.value.trim()?p:n).focus();return}
+  /* כאן יתווסף אירוע Lead לפיקסל של מטא ושמירת הליד ב-CRM */
+  setTimeout(()=>bubble('bot','תודה! אליה יחזור אליכם בהקדם.'),400)});
+ const r=row(a);r.appendChild(btn('vz-ghost','להתחיל מחדש',start));scroll()};
+
+/* open / close + peek */
+let opened=false;
+const open=()=>{peek.hidden=true;opened=true;if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');boot();if(api)api.resume();if(!log.children.length)start()};
+const close=()=>{if(api)api.pause()};
+fab.addEventListener('click',open);$('vzPeekGo').addEventListener('click',open);
+$('vzX').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('close',close);
+$('vzPeekX').addEventListener('click',()=>{peek.hidden=true;opened=true});
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+setTimeout(()=>{const q=$('quote').getBoundingClientRect();if(!opened&&!(q.top<innerHeight&&q.bottom>0))peek.hidden=false},6500);
+const bar=$('bar');if(bar){const f=()=>document.body.classList.toggle('bar-on',bar.classList.contains('on'));new MutationObserver(f).observe(bar,{attributes:true,attributeFilter:['class']});f()}
+}
+
+</script>
+</body>
+</html>
