@@ -376,6 +376,22 @@ footer{background:var(--navy2);color:#b9c2d8;padding:46px 0 110px;font-size:15.5
 @media (max-width:560px){.vz-fab .vz-l2{display:none}}
 @media (max-width:900px){.vz-ch{gap:6px}.vz-ch button{font-size:14px;padding:7px 12px;min-height:40px}.vz-hd{padding:9px 12px}.vz-av{width:38px;height:38px}}
 </style>
+<!-- Meta Pixel: אליה נגררים -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','2276775606225298');fbq('track','PageView');
+/* ליד מהאתר: אירוע Lead לפיקסל, ושליחה ל-CRM כשכתובת החיבור מוגדרת */
+window.EC_LEAD_HOOK='';
+window.ecLead=function(d){
+ try{fbq('track','Lead',{content_name:d.model||'פנייה מהאתר'})}catch(e){}
+ var u=window.EC_LEAD_HOOK;if(!u)return;
+ var k=(d.phone||'').replace(/\D/g,'');if(window['ecSent'+k])return;window['ecSent'+k]=1;
+ var b=new URLSearchParams(d);b.append('page',location.href);
+ try{if(!(navigator.sendBeacon&&navigator.sendBeacon(u,b)))fetch(u,{method:'POST',body:b,mode:'no-cors',keepalive:true})}catch(e){}
+};
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me"]');if(a&&!a.id&&!a.classList.contains('vz-wa')){try{fbq('track','Contact')}catch(x){}}});
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2276775606225298&ev=PageView&noscript=1"></noscript>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -740,6 +756,7 @@ footer{background:var(--navy2);color:#b9c2d8;padding:46px 0 110px;font-size:15.5
     <div class="fld"><label for="fName">שם</label><input id="fName" name="name" autocomplete="name" placeholder="איך קוראים לכם?"></div>
     <div class="fld"><label for="fPhone">טלפון</label><input id="fPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="050-0000000" dir="ltr" style="text-align:right"></div>
    </div>
+   <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true"><label for="fWeb">אתר</label><input id="fWeb" name="website" tabindex="-1" autocomplete="off"></div>
    <div class="fld"><label for="fNote">ספרו לנו על הרעיון <span style="font-weight:500;color:var(--muted)">(לא חובה)</span></label><textarea id="fNote" name="note" placeholder="למשל: קפה ומאפים לאירועים, עובד לבד, צריך מקום לשני מקררים"></textarea></div>
    <a id="send" class="btn" href="https://wa.me/972526515770" target="_blank" rel="noopener"><svg class="i f"><use href="#wa"/></svg>שליחה בוואטסאפ</a>
    <div class="err" id="err" role="alert"></div>
@@ -820,7 +837,9 @@ $('qf').addEventListener('change',upd);
 $('qf').addEventListener('submit',e=>e.preventDefault());
 $('send').addEventListener('click',e=>{
  if(!$('fName').value.trim()||$('fPhone').value.replace(/\D/g,'').length<9){e.preventDefault();$('err').textContent='כדי שנוכל לחזור אליכם, מלאו שם וטלפון.';($('fName').value.trim()?$('fPhone'):$('fName')).focus();return}
- /* כאן יתווסף אירוע Lead לפיקסל של מטא ושמירת הליד ב-CRM */
+ const need=[...document.querySelectorAll('.chips input[type=checkbox]:checked')].map(x=>x.value);
+ const nt=[need.length?'חשוב שיהיה: '+need.join(', '):'',$('fNote').value.trim()?'על הרעיון: '+$('fNote').value.trim():''].filter(Boolean).join(' | ');
+ window.ecLead&&ecLead({name:$('fName').value.trim(),phone:$('fPhone').value.trim(),model:(document.querySelector('input[name=type]:checked')?.value||'')+' (טופס באתר)',notes:nt,website:$('fWeb').value});
 });
 const smooth=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
 document.querySelectorAll('button[data-t]').forEach(b=>b.addEventListener('click',()=>{$('t'+b.dataset.t).checked=true;upd();$('quote').scrollIntoView({behavior:smooth()})}));
@@ -1015,7 +1034,7 @@ const qSend=()=>{const f=mk('div','vz-f'),two=mk('div','vz-two');
  const upd=()=>{a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(text());er.textContent=''};
  f.addEventListener('input',upd);upd();
  a.addEventListener('click',e=>{if(!n.value.trim()||p.value.replace(/\D/g,'').length<9){e.preventDefault();er.textContent='כדי שנוכל לחזור אליכם, מלאו שם וטלפון.';(n.value.trim()?p:n).focus();return}
-  /* כאן יתווסף אירוע Lead לפיקסל של מטא ושמירת הליד ב-CRM */
+  window.ecLead&&ecLead({name:n.value.trim(),phone:p.value.trim(),model:'הדמיה בתלת־ממד באתר',notes:summary().map(([k,v])=>k+': '+v).join(' | ')+(t.value.trim()?' | הערות: '+t.value.trim():''),website:''});
   setTimeout(()=>bubble('bot','תודה! אליה יחזור אליכם בהקדם.'),400)});
  const r=row(a);r.appendChild(btn('vz-ghost','להתחיל מחדש',start));scroll()};
 
