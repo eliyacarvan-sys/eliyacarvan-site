@@ -89,7 +89,7 @@ nav a:hover::after{transform:scaleX(1)}
 .hero-ph figcaption{position:absolute;bottom:-18px;right:24px;display:flex;align-items:center;gap:10px;background:#fff;color:var(--ink);font-weight:800;font-size:15px;padding:10px 16px;border-radius:14px;box-shadow:0 12px 30px rgba(0,0,0,.25)}
 .hero-ph figcaption b{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--orange);color:#fff;font-size:18px}
 .hero .tag3{display:inline-flex;align-items:center;gap:8px;background:rgba(201,179,122,.14);color:var(--gold2);font-weight:700;font-size:14px;padding:7px 14px;border-radius:999px;box-shadow:inset 0 0 0 1px rgba(201,179,122,.35);margin-bottom:18px}
-.hero h1{font-size:clamp(36px,5.4vw,64px);line-height:1.08}
+.hero h1{font-size:clamp(36px,5.4vw,64px);line-height:1.08}@media (max-width:420px){.hero h1{font-size:31px}}
 .hero h1 em{font-style:normal;color:var(--gold);display:block}
 .hero p.sub{font-size:clamp(17px,2vw,21px);color:#d5dcee;max-width:560px;margin-top:18px;font-weight:500}
 .hero .cta{display:grid;grid-template-columns:auto auto;justify-content:start;gap:12px;margin-top:30px}
@@ -297,7 +297,7 @@ footer{background:var(--navy2);color:#b9c2d8;padding:46px 0 110px;font-size:15.5
 .vz-px{position:absolute;top:8px;left:8px;width:30px;height:30px;border:0;border-radius:50%;background:var(--bg);color:var(--muted);cursor:pointer;font-size:14px}
 @keyframes vzin{from{opacity:0;transform:translateY(12px) scale(.96)}to{opacity:1;transform:none}}
 @media (max-width:900px){body.bar-on .vz-fab{bottom:calc(84px + env(safe-area-inset-bottom))}body.bar-on .vz-peek{bottom:calc(148px + env(safe-area-inset-bottom))}}
-@media (max-width:900px){.vz-fab{font-size:15px;padding:8px 15px 8px 9px}.vz-fab .vz-ic{width:30px;height:30px}}
+@media (max-width:900px){.vz-fab{font-size:15px;padding:8px 15px 8px 9px;transition:transform .2s,bottom .25s,opacity .25s}.vz-fab .vz-ic{width:30px;height:30px}body:not(.bar-on) .vz-fab{opacity:0;pointer-events:none;transform:translateY(16px)}}
 
 .vz{border:0;padding:0;width:min(1120px,96vw);max-width:100vw;height:min(780px,94dvh);max-height:100dvh;border-radius:22px;background:#f4f5f7;color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.4);overflow:hidden}
 .vz[open]{display:flex;flex-direction:column}
@@ -1047,7 +1047,7 @@ $('vzX').addEventListener('click',()=>dlg.close());
 dlg.addEventListener('close',close);
 $('vzPeekX').addEventListener('click',()=>{peek.hidden=true;opened=true});
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
-setTimeout(()=>{const q=$('quote').getBoundingClientRect();if(opened||(q.top<innerHeight&&q.bottom>0))return;peek.hidden=false;const y0=scrollY,hide=()=>{peek.hidden=true;removeEventListener('scroll',sc)},sc=()=>{if(Math.abs(scrollY-y0)>320)hide()};addEventListener('scroll',sc,{passive:true});setTimeout(hide,12000)},6500);
+setTimeout(()=>{const q=$('quote').getBoundingClientRect();if(opened||innerWidth<=900||(q.top<innerHeight&&q.bottom>0))return;peek.hidden=false;const y0=scrollY,hide=()=>{peek.hidden=true;removeEventListener('scroll',sc)},sc=()=>{if(Math.abs(scrollY-y0)>320)hide()};addEventListener('scroll',sc,{passive:true});setTimeout(hide,12000)},6500);
 const bar=$('bar');if(bar){const f=()=>document.body.classList.toggle('bar-on',bar.classList.contains('on'));new MutationObserver(f).observe(bar,{attributes:true,attributeFilter:['class']});f()}
 }
 
