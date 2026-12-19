@@ -3,8 +3,8 @@
 <pre id="out">loading...</pre>
 <div class="row" id="row" aria-hidden="true"></div>
 <script>
-let sizes0=(new URLSearchParams(location.search).get('s')||'360x800,390x844,412x915').split(',').map(s=>s.split('x').map(Number));const sizes=[];(secs.length?secs:['']).forEach(sc=>sizes0.forEach(z=>sizes.push([z[0],z[1],sc])));
 const path='/';const secs=(new URLSearchParams(location.search).get('sec')||'').split(',').filter(Boolean);const off=+(new URLSearchParams(location.search).get('off')||0);
+let sizes0=(new URLSearchParams(location.search).get('s')||'360x800,390x844,412x915').split(',').map(s=>s.split('x').map(Number));const sizes=[];(secs.length?secs:['']).forEach(sc=>sizes0.forEach(z=>sizes.push([z[0],z[1],sc])));
 const out=document.getElementById('out'),row=document.getElementById('row');let res=[];
 sizes.forEach(([w,h,sc],i)=>{const f=document.createElement('iframe');f.width=w;f.height=h;f.src=path+'?chk='+i;f.id='f'+i;row.appendChild(f);
  f.onload=()=>setTimeout(()=>{const d=f.contentDocument,W=f.contentWindow;if(sc){const t=sc==='footer'?d.querySelector('footer'):d.getElementById(sc);if(t){t.scrollIntoView({behavior:'instant'});W.scrollBy({top:off,behavior:'instant'})}}const de=d.documentElement;
