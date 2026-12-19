@@ -6,7 +6,7 @@
 const path='/';const secs=(new URLSearchParams(location.search).get('sec')||'').split(',').filter(Boolean);const off=+(new URLSearchParams(location.search).get('off')||0);
 let sizes0=(new URLSearchParams(location.search).get('s')||'360x800,390x844,412x915').split(',').map(s=>s.split('x').map(Number));const sizes=[];(secs.length?secs:['']).forEach(sc=>sizes0.forEach(z=>sizes.push([z[0],z[1],sc])));
 const out=document.getElementById('out'),row=document.getElementById('row');let res=[];
-sizes.forEach(([w,h,sc],i)=>{const f=document.createElement('iframe');f.width=w;f.height=h;f.src=path+'?chk='+i;f.id='f'+i;row.appendChild(f);
+sizes.forEach(([w,h,sc],i)=>{const f=document.createElement('iframe');f.width=w;f.height=h;f.src=path+'?chk='+i+'&t='+Date.now();f.id='f'+i;row.appendChild(f);
  f.onload=()=>setTimeout(()=>{const d=f.contentDocument,W=f.contentWindow;if(sc){const t=sc==='footer'?d.querySelector('footer'):d.getElementById(sc);if(t){t.scrollIntoView({behavior:'instant'});W.scrollBy({top:off,behavior:'instant'})}}const de=d.documentElement;
   const bad=[];d.querySelectorAll('body *').forEach(el=>{const r=el.getBoundingClientRect();if(r.width===0||r.height===0)return;
    let p=el.parentElement,clipped=false;while(p&&p!==d.body){const cs=W.getComputedStyle(p);if(cs.overflowX!=='visible'||cs.overflow!=='visible'&&cs.overflow!=='clip visible'){clipped=true;break}p=p.parentElement}
