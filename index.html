@@ -28,7 +28,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
-body{margin:0;font-family:Heebo,system-ui,sans-serif;color:var(--ink);background:#fff;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body{margin:0;overflow-x:hidden;overflow-x:clip;font-family:Heebo,system-ui,sans-serif;color:var(--ink);background:#fff;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:inherit}
 .wrap{width:min(1160px,100% - 40px);margin-inline:auto}
@@ -546,36 +546,36 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
    <a class="btn btn-n" href="#quote">רוצה כזה גם<svg class="i"><use href="#ar"/></svg></a>
   </div>
   <div class="gal">
-  <button type="button" class="gi" data-i="0" data-full="img/gal-01.jpg" aria-label="הגדלת תמונה: פודטראק בצבע שמנת בתערוכה"><img src="img/gal-01-t.jpg" alt="פודטראק בצבע שמנת בתערוכה" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="1" data-full="img/gal-02.jpg" aria-label="הגדלת תמונה: פודטראק בצבע שמנת בתערוכה, עם הדגל שלנו"><img src="img/gal-02-t.jpg" alt="פודטראק בצבע שמנת בתערוכה, עם הדגל שלנו" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="2" data-full="img/gal-03.jpg" aria-label="הגדלת תמונה: פודטראק ירוק מואר בערב"><img src="img/gal-03-t.jpg" alt="פודטראק ירוק מואר בערב" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="3" data-full="img/gal-04.jpg" aria-label="הגדלת תמונה: פודטראק לבן מאובזר, פתוח מהצד"><img src="img/gal-04-t.jpg" alt="פודטראק לבן מאובזר, פתוח מהצד" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="4" data-full="img/gal-05.jpg" aria-label="הגדלת תמונה: קהל ליד פודטראק באירוע"><img src="img/gal-05-t.jpg" alt="קהל ליד פודטראק באירוע" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="5" data-full="img/gal-06.jpg" aria-label="הגדלת תמונה: העמדה שלנו בתערוכה עם עגלה בטורקיז"><img src="img/gal-06-t.jpg" alt="העמדה שלנו בתערוכה עם עגלה בטורקיז" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="6" data-full="img/gal-07.jpg" aria-label="הגדלת תמונה: פודטראק בטורקיז עם תאורת שרשרת"><img src="img/gal-07-t.jpg" alt="פודטראק בטורקיז עם תאורת שרשרת" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="7" data-full="img/gal-08.jpg" aria-label="הגדלת תמונה: פודטראק בצבע שמנת עם שני חלונות פתוחים"><img src="img/gal-08-t.jpg" alt="פודטראק בצבע שמנת עם שני חלונות פתוחים" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="8" data-full="img/gal-09.jpg" aria-label="הגדלת תמונה: פנים עגלה בעיצוב קרוון עם משטח נירוסטה"><img src="img/gal-09-t.jpg" alt="פנים עגלה בעיצוב קרוון עם משטח נירוסטה" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="9" data-full="img/gal-10.jpg" aria-label="הגדלת תמונה: פודטראק בצבע שמנת מול לקוחות"><img src="img/gal-10-t.jpg" alt="פודטראק בצבע שמנת מול לקוחות" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="10" data-full="img/gal-11.jpg" aria-label="הגדלת תמונה: פודטראק צהוב עם חלון פתוח"><img src="img/gal-11-t.jpg" alt="פודטראק צהוב עם חלון פתוח" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="11" data-full="img/gal-12.jpg" aria-label="הגדלת תמונה: לקוחות בודקים פודטראק"><img src="img/gal-12-t.jpg" alt="לקוחות בודקים פודטראק" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="12" data-full="img/gal-13.jpg" aria-label="הגדלת תמונה: עגלה בצבע מנטה עם רמפה אחורית"><img src="img/gal-13-t.jpg" alt="עגלה בצבע מנטה עם רמפה אחורית" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="13" data-full="img/gal-14.jpg" aria-label="הגדלת תמונה: מבט לתוך פודטראק"><img src="img/gal-14-t.jpg" alt="מבט לתוך פודטראק" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="14" data-full="img/gal-15.jpg" aria-label="הגדלת תמונה: פודטראק ירוק פתוח לרווחה"><img src="img/gal-15-t.jpg" alt="פודטראק ירוק פתוח לרווחה" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="15" data-full="img/gal-16.jpg" aria-label="הגדלת תמונה: פודטראק עם חיפוי עץ"><img src="img/gal-16-t.jpg" alt="פודטראק עם חיפוי עץ" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="16" data-full="img/gal-17.jpg" aria-label="הגדלת תמונה: עגלה מנירוסטה מבריקה בעיצוב קרוון"><img src="img/gal-17-t.jpg" alt="עגלה מנירוסטה מבריקה בעיצוב קרוון" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="17" data-full="img/gal-18.jpg" aria-label="הגדלת תמונה: בתערוכה, ליד פודטראק שבנינו"><img src="img/gal-18-t.jpg" alt="בתערוכה, ליד פודטראק שבנינו" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="18" data-full="img/gal-19.jpg" aria-label="הגדלת תמונה: עגלה ירוקה בסדנה"><img src="img/gal-19-t.jpg" alt="עגלה ירוקה בסדנה" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="19" data-full="img/gal-20.jpg" aria-label="הגדלת תמונה: מבט מהדלת אל מקרר תצוגה"><img src="img/gal-20-t.jpg" alt="מבט מהדלת אל מקרר תצוגה" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="20" data-full="img/gal-21.jpg" aria-label="הגדלת תמונה: פודטראק ירוק עם חלון גדול"><img src="img/gal-21-t.jpg" alt="פודטראק ירוק עם חלון גדול" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="21" data-full="img/gal-22.jpg" aria-label="הגדלת תמונה: קיוסק שחור עם חלון פתוח"><img src="img/gal-22-t.jpg" alt="קיוסק שחור עם חלון פתוח" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="22" data-full="img/gal-23.jpg" aria-label="הגדלת תמונה: פודטראק צהוב בסדנה"><img src="img/gal-23-t.jpg" alt="פודטראק צהוב בסדנה" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="23" data-full="img/gal-24.jpg" aria-label="הגדלת תמונה: נגרר אדום עם תנור"><img src="img/gal-24-t.jpg" alt="נגרר אדום עם תנור" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="24" data-full="img/gal-25.jpg" aria-label="הגדלת תמונה: פודטראק בטורקיז סגור"><img src="img/gal-25-t.jpg" alt="פודטראק בטורקיז סגור" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="25" data-full="img/gal-26.jpg" aria-label="הגדלת תמונה: פודטראק אפור סגור"><img src="img/gal-26-t.jpg" alt="פודטראק אפור סגור" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="26" data-full="img/gal-27.jpg" aria-label="הגדלת תמונה: פודטראק לבן מאחור"><img src="img/gal-27-t.jpg" alt="פודטראק לבן מאחור" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="27" data-full="img/gal-28.jpg" aria-label="הגדלת תמונה: פודטראק ירוק מאחור"><img src="img/gal-28-t.jpg" alt="פודטראק ירוק מאחור" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="28" data-full="img/gal-29.jpg" aria-label="הגדלת תמונה: פודטראק לבן מאחור עם דלת"><img src="img/gal-29-t.jpg" alt="פודטראק לבן מאחור עם דלת" width="480" height="480" decoding="async"></button>
-  <button type="button" class="gi" data-i="29" data-full="img/gal-30.jpg" aria-label="הגדלת תמונה: עגלה לבנה סגורה עם גלגל רזרבי"><img src="img/gal-30-t.jpg" alt="עגלה לבנה סגורה עם גלגל רזרבי" width="480" height="480" decoding="async"></button>
+  <button type="button" class="gi" data-i="0" data-full="img/gal-01.jpg" aria-label="הגדלת תמונה: פודטראק בצבע שמנת בתערוכה"><img src="img/gal-01-t.jpg" alt="פודטראק בצבע שמנת בתערוכה" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="1" data-full="img/gal-02.jpg" aria-label="הגדלת תמונה: פודטראק בצבע שמנת בתערוכה, עם הדגל שלנו"><img src="img/gal-02-t.jpg" alt="פודטראק בצבע שמנת בתערוכה, עם הדגל שלנו" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="2" data-full="img/gal-03.jpg" aria-label="הגדלת תמונה: פודטראק ירוק מואר בערב"><img src="img/gal-03-t.jpg" alt="פודטראק ירוק מואר בערב" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="3" data-full="img/gal-04.jpg" aria-label="הגדלת תמונה: פודטראק לבן מאובזר, פתוח מהצד"><img src="img/gal-04-t.jpg" alt="פודטראק לבן מאובזר, פתוח מהצד" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="4" data-full="img/gal-05.jpg" aria-label="הגדלת תמונה: קהל ליד פודטראק באירוע"><img src="img/gal-05-t.jpg" alt="קהל ליד פודטראק באירוע" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="5" data-full="img/gal-06.jpg" aria-label="הגדלת תמונה: העמדה שלנו בתערוכה עם עגלה בטורקיז"><img src="img/gal-06-t.jpg" alt="העמדה שלנו בתערוכה עם עגלה בטורקיז" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="6" data-full="img/gal-07.jpg" aria-label="הגדלת תמונה: פודטראק בטורקיז עם תאורת שרשרת"><img src="img/gal-07-t.jpg" alt="פודטראק בטורקיז עם תאורת שרשרת" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="7" data-full="img/gal-08.jpg" aria-label="הגדלת תמונה: פודטראק בצבע שמנת עם שני חלונות פתוחים"><img src="img/gal-08-t.jpg" alt="פודטראק בצבע שמנת עם שני חלונות פתוחים" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="8" data-full="img/gal-09.jpg" aria-label="הגדלת תמונה: פנים עגלה בעיצוב קרוון עם משטח נירוסטה"><img src="img/gal-09-t.jpg" alt="פנים עגלה בעיצוב קרוון עם משטח נירוסטה" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="9" data-full="img/gal-10.jpg" aria-label="הגדלת תמונה: פודטראק בצבע שמנת מול לקוחות"><img src="img/gal-10-t.jpg" alt="פודטראק בצבע שמנת מול לקוחות" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="10" data-full="img/gal-11.jpg" aria-label="הגדלת תמונה: פודטראק צהוב עם חלון פתוח"><img src="img/gal-11-t.jpg" alt="פודטראק צהוב עם חלון פתוח" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="11" data-full="img/gal-12.jpg" aria-label="הגדלת תמונה: לקוחות בודקים פודטראק"><img src="img/gal-12-t.jpg" alt="לקוחות בודקים פודטראק" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="12" data-full="img/gal-13.jpg" aria-label="הגדלת תמונה: עגלה בצבע מנטה עם רמפה אחורית"><img src="img/gal-13-t.jpg" alt="עגלה בצבע מנטה עם רמפה אחורית" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="13" data-full="img/gal-14.jpg" aria-label="הגדלת תמונה: מבט לתוך פודטראק"><img src="img/gal-14-t.jpg" alt="מבט לתוך פודטראק" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="14" data-full="img/gal-15.jpg" aria-label="הגדלת תמונה: פודטראק ירוק פתוח לרווחה"><img src="img/gal-15-t.jpg" alt="פודטראק ירוק פתוח לרווחה" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="15" data-full="img/gal-16.jpg" aria-label="הגדלת תמונה: פודטראק עם חיפוי עץ"><img src="img/gal-16-t.jpg" alt="פודטראק עם חיפוי עץ" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="16" data-full="img/gal-17.jpg" aria-label="הגדלת תמונה: עגלה מנירוסטה מבריקה בעיצוב קרוון"><img src="img/gal-17-t.jpg" alt="עגלה מנירוסטה מבריקה בעיצוב קרוון" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="17" data-full="img/gal-18.jpg" aria-label="הגדלת תמונה: בתערוכה, ליד פודטראק שבנינו"><img src="img/gal-18-t.jpg" alt="בתערוכה, ליד פודטראק שבנינו" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="18" data-full="img/gal-19.jpg" aria-label="הגדלת תמונה: עגלה ירוקה בסדנה"><img src="img/gal-19-t.jpg" alt="עגלה ירוקה בסדנה" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="19" data-full="img/gal-20.jpg" aria-label="הגדלת תמונה: מבט מהדלת אל מקרר תצוגה"><img src="img/gal-20-t.jpg" alt="מבט מהדלת אל מקרר תצוגה" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="20" data-full="img/gal-21.jpg" aria-label="הגדלת תמונה: פודטראק ירוק עם חלון גדול"><img src="img/gal-21-t.jpg" alt="פודטראק ירוק עם חלון גדול" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="21" data-full="img/gal-22.jpg" aria-label="הגדלת תמונה: קיוסק שחור עם חלון פתוח"><img src="img/gal-22-t.jpg" alt="קיוסק שחור עם חלון פתוח" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="22" data-full="img/gal-23.jpg" aria-label="הגדלת תמונה: פודטראק צהוב בסדנה"><img src="img/gal-23-t.jpg" alt="פודטראק צהוב בסדנה" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="23" data-full="img/gal-24.jpg" aria-label="הגדלת תמונה: נגרר אדום עם תנור"><img src="img/gal-24-t.jpg" alt="נגרר אדום עם תנור" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="24" data-full="img/gal-25.jpg" aria-label="הגדלת תמונה: פודטראק בטורקיז סגור"><img src="img/gal-25-t.jpg" alt="פודטראק בטורקיז סגור" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="25" data-full="img/gal-26.jpg" aria-label="הגדלת תמונה: פודטראק אפור סגור"><img src="img/gal-26-t.jpg" alt="פודטראק אפור סגור" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="26" data-full="img/gal-27.jpg" aria-label="הגדלת תמונה: פודטראק לבן מאחור"><img src="img/gal-27-t.jpg" alt="פודטראק לבן מאחור" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="27" data-full="img/gal-28.jpg" aria-label="הגדלת תמונה: פודטראק ירוק מאחור"><img src="img/gal-28-t.jpg" alt="פודטראק ירוק מאחור" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="28" data-full="img/gal-29.jpg" aria-label="הגדלת תמונה: פודטראק לבן מאחור עם דלת"><img src="img/gal-29-t.jpg" alt="פודטראק לבן מאחור עם דלת" width="480" height="480" loading="lazy" decoding="async"></button>
+  <button type="button" class="gi" data-i="29" data-full="img/gal-30.jpg" aria-label="הגדלת תמונה: עגלה לבנה סגורה עם גלגל רזרבי"><img src="img/gal-30-t.jpg" alt="עגלה לבנה סגורה עם גלגל רזרבי" width="480" height="480" loading="lazy" decoding="async"></button>
   <button type="button" class="gi" data-i="30" data-full="img/gal-31.jpg" aria-label="הגדלת תמונה: עגלת מזון אדומה עם חלון הגשה גדול פתוח"><img src="img/gal-31-t.jpg" alt="עגלת מזון אדומה עם חלון הגשה גדול פתוח" width="480" height="480" loading="lazy" decoding="async"></button>
   <button type="button" class="gi" data-i="31" data-full="img/gal-32.jpg" aria-label="הגדלת תמונה: פנים פודטראק: ויטרינת קירור, משטחי נירוסטה ומזגן"><img src="img/gal-32-t.jpg" alt="פנים פודטראק: ויטרינת קירור, משטחי נירוסטה ומזגן" width="480" height="480" loading="lazy" decoding="async"></button>
   <button type="button" class="gi" data-i="32" data-full="img/gal-33.jpg" aria-label="הגדלת תמונה: עגלה ורודה בגימור צבע מלא, מוכנה לאיסוף"><img src="img/gal-33-t.jpg" alt="עגלה ורודה בגימור צבע מלא, מוכנה לאיסוף" width="480" height="480" loading="lazy" decoding="async"></button>
@@ -756,7 +756,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     <div class="fld"><label for="fName">שם</label><input id="fName" name="name" autocomplete="name" placeholder="איך קוראים לכם?"></div>
     <div class="fld"><label for="fPhone">טלפון</label><input id="fPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="050-0000000" dir="ltr" style="text-align:right"></div>
    </div>
-   <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true"><label for="fWeb">אתר</label><input id="fWeb" name="website" tabindex="-1" autocomplete="off"></div>
+   <div style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);opacity:0;pointer-events:none" aria-hidden="true"><label for="fWeb">אתר</label><input id="fWeb" name="website" tabindex="-1" autocomplete="off"></div>
    <div class="fld"><label for="fNote">ספרו לנו על הרעיון <span style="font-weight:500;color:var(--muted)">(לא חובה)</span></label><textarea id="fNote" name="note" placeholder="למשל: קפה ומאפים לאירועים, עובד לבד, צריך מקום לשני מקררים"></textarea></div>
    <a id="send" class="btn" href="https://wa.me/972526515770" target="_blank" rel="noopener"><svg class="i f"><use href="#wa"/></svg>שליחה בוואטסאפ</a>
    <div class="err" id="err" role="alert"></div>
@@ -788,7 +788,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
  <button type="button" class="vz-px" id="vzPeekX" aria-label="סגירה">✕</button>
  <b>איך ייראה הפודטראק שלכם?</b>
  <p>בנו אותו בתלת־ממד תוך דקה: גודל, צבע, ציוד ושם העסק. אפשר לסובב ולראות אותו מכל כיוון.</p>
- <button type="button" class="btn btn-o" id="vzPeekGo">לבניית הדמיה בתלת־ממד, לחצו כאן</button>
+ <button type="button" class="btn btn-o" id="vzPeekGo">לבנות הדמיה בתלת־ממד</button>
 </div>
 <dialog class="vz" id="vz" aria-label="הדמיה בתלת־ממד">
  <div class="vz-hd">
@@ -1047,7 +1047,7 @@ $('vzX').addEventListener('click',()=>dlg.close());
 dlg.addEventListener('close',close);
 $('vzPeekX').addEventListener('click',()=>{peek.hidden=true;opened=true});
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
-setTimeout(()=>{const q=$('quote').getBoundingClientRect();if(!opened&&!(q.top<innerHeight&&q.bottom>0))peek.hidden=false},6500);
+setTimeout(()=>{const q=$('quote').getBoundingClientRect();if(opened||(q.top<innerHeight&&q.bottom>0))return;peek.hidden=false;const y0=scrollY,hide=()=>{peek.hidden=true;removeEventListener('scroll',sc)},sc=()=>{if(Math.abs(scrollY-y0)>320)hide()};addEventListener('scroll',sc,{passive:true});setTimeout(hide,12000)},6500);
 const bar=$('bar');if(bar){const f=()=>document.body.classList.toggle('bar-on',bar.classList.contains('on'));new MutationObserver(f).observe(bar,{attributes:true,attributeFilter:['class']});f()}
 }
 
